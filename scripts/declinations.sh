@@ -1,0 +1,1 @@
+for y in {1978..1979}; do for m in {1..12}; do astrobin -b1.$m.$y -ut05:15:00 -geopos80.27,13.08,0  -p0123456789m -fPTZd -g, -head; done; done > ephemeris_30yr.csv

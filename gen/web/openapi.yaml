@@ -429,6 +429,8 @@ components:
           items:
             $ref: '#/components/schemas/Transit'
             description: general unauspicious timing
+        planets:
+          $ref: '#/components/schemas/PlanetData'
         tags:
           type: array
           items:

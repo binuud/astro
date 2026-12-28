@@ -171,6 +171,10 @@ run-scratch: ## Dev programs, to check functionality
 run-panchang: ## Create panchang json files ./scripts/panchangJson/panchang/
 	./scripts/runPanchang.sh	
 
+
+run-dev: ## run dev
+	./scripts/runDev.sh
+
 run-life-span: ## run life span and chart test
 	./scripts/runLifeSpan.sh
 

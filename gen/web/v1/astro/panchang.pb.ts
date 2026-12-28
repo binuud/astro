@@ -39,6 +39,13 @@ export type Transits = {
   yamaGandam?: Kaalam
 }
 
+export type PlanetData = {
+  lng?: number[]
+  lat?: number[]
+  dec?: number[]
+  speed?: number[]
+}
+
 export type PanchangDay = {
   year?: number
   month?: number
@@ -61,6 +68,7 @@ export type PanchangDay = {
   marriage?: Transit[]
   good?: Transit[]
   bad?: Transit[]
+  planets?: PlanetData
   tags?: AstroMetas.AstroMetasPanchangTags[]
 }
 

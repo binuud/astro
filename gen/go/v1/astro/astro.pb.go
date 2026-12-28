@@ -13,7 +13,6 @@
 package astro
 
 import (
-	_ "google.golang.org/genproto/googleapis/api/annotations"
 	protoreflect "google.golang.org/protobuf/reflect/protoreflect"
 	protoimpl "google.golang.org/protobuf/runtime/protoimpl"
 	timestamppb "google.golang.org/protobuf/types/known/timestamppb"
@@ -1012,7 +1011,7 @@ var File_v1_astro_astro_proto protoreflect.FileDescriptor
 
 const file_v1_astro_astro_proto_rawDesc = "" +
 	"\n" +
-	"\x14v1/astro/astro.proto\x12\x05astro\x1a\x1cgoogle/api/annotations.proto\x1a\x1fgoogle/protobuf/timestamp.proto\x1a\x14v1/astro/metas.proto\x1a\x14v1/astro/dasha.proto\"\x96\x05\n" +
+	"\x14v1/astro/astro.proto\x12\x05astro\x1a\x1fgoogle/protobuf/timestamp.proto\x1a\x14v1/astro/metas.proto\x1a\x14v1/astro/dasha.proto\"\x96\x05\n" +
 	"\bMetadata\x12\x10\n" +
 	"\x03uid\x18\x01 \x01(\tR\x03uid\x12\x12\n" +
 	"\x04name\x18\x02 \x01(\tR\x04name\x12\x14\n" +

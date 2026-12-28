@@ -13,7 +13,6 @@
 package astro
 
 import (
-	_ "google.golang.org/genproto/googleapis/api/annotations"
 	protoreflect "google.golang.org/protobuf/reflect/protoreflect"
 	protoimpl "google.golang.org/protobuf/runtime/protoimpl"
 	reflect "reflect"
@@ -120,7 +119,7 @@ var File_v1_astro_ephimeris_proto protoreflect.FileDescriptor
 
 const file_v1_astro_ephimeris_proto_rawDesc = "" +
 	"\n" +
-	"\x18v1/astro/ephimeris.proto\x12\x05astro\x1a\x1cgoogle/api/annotations.proto\x1a\x14v1/astro/metas.proto\"B\n" +
+	"\x18v1/astro/ephimeris.proto\x12\x05astro\x1a\x14v1/astro/metas.proto\"B\n" +
 	"\x10EphimerisRequest\x12.\n" +
 	"\tbirthData\x18\x01 \x01(\v2\x10.astro.BirthDataR\tbirthData\"+\n" +
 	"\x11EphimerisResponse\x12\x16\n" +

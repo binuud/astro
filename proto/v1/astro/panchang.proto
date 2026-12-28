@@ -49,6 +49,18 @@ message Transits {
   Kaalam yamaGandam = 54;
 }
 
+message PlanetData {
+  // in order "asc", "sun", "moon", "mars", "mercury", "jupiter", "venus", "saturn", "rahu", "ketu", "neptune", "uranus", "pluto"
+  // longitude of planets
+  repeated float lng = 1;
+  // in order "asc", "sun", "moon", "mars", "mercury", "jupiter", "venus", "saturn", "rahu", "ketu", "neptune", "uranus", "pluto"
+  // latitude of planets
+  repeated float lat = 2;
+  repeated float dec = 3; //declination
+  // negative number indicates retrograde
+  repeated float speed = 4;
+}
+
 message PanchangDay {
 
   int32 year = 1;
@@ -76,6 +88,8 @@ message PanchangDay {
   repeated Transit marriage = 101; // suitable for marriage ceremony
   repeated Transit good = 102;     // general favourable timing
   repeated Transit bad = 103;      // general unauspicious timing
+
+  PlanetData planets = 61;  
 
   repeated AstroMetas.PanchangTags tags = 201;
 }
