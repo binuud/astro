@@ -333,6 +333,79 @@ func (x *Transits) GetYamaGandam() *Kaalam {
 	return nil
 }
 
+type PlanetData struct {
+	state protoimpl.MessageState `protogen:"open.v1"`
+	// in order "asc", "sun", "moon", "mars", "mercury", "jupiter", "venus", "saturn", "rahu", "ketu", "neptune", "uranus", "pluto"
+	// longitude of planets
+	Lng []float32 `protobuf:"fixed32,1,rep,packed,name=lng,proto3" json:"lng,omitempty"`
+	// in order "asc", "sun", "moon", "mars", "mercury", "jupiter", "venus", "saturn", "rahu", "ketu", "neptune", "uranus", "pluto"
+	// latitude of planets
+	Lat []float32 `protobuf:"fixed32,2,rep,packed,name=lat,proto3" json:"lat,omitempty"`
+	Dec []float32 `protobuf:"fixed32,3,rep,packed,name=dec,proto3" json:"dec,omitempty"` //declination
+	// negative number indicates retrograde
+	Speed         []float32 `protobuf:"fixed32,4,rep,packed,name=speed,proto3" json:"speed,omitempty"`
+	unknownFields protoimpl.UnknownFields
+	sizeCache     protoimpl.SizeCache
+}
+
+func (x *PlanetData) Reset() {
+	*x = PlanetData{}
+	mi := &file_v1_astro_panchang_proto_msgTypes[4]
+	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
+	ms.StoreMessageInfo(mi)
+}
+
+func (x *PlanetData) String() string {
+	return protoimpl.X.MessageStringOf(x)
+}
+
+func (*PlanetData) ProtoMessage() {}
+
+func (x *PlanetData) ProtoReflect() protoreflect.Message {
+	mi := &file_v1_astro_panchang_proto_msgTypes[4]
+	if x != nil {
+		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
+		if ms.LoadMessageInfo() == nil {
+			ms.StoreMessageInfo(mi)
+		}
+		return ms
+	}
+	return mi.MessageOf(x)
+}
+
+// Deprecated: Use PlanetData.ProtoReflect.Descriptor instead.
+func (*PlanetData) Descriptor() ([]byte, []int) {
+	return file_v1_astro_panchang_proto_rawDescGZIP(), []int{4}
+}
+
+func (x *PlanetData) GetLng() []float32 {
+	if x != nil {
+		return x.Lng
+	}
+	return nil
+}
+
+func (x *PlanetData) GetLat() []float32 {
+	if x != nil {
+		return x.Lat
+	}
+	return nil
+}
+
+func (x *PlanetData) GetDec() []float32 {
+	if x != nil {
+		return x.Dec
+	}
+	return nil
+}
+
+func (x *PlanetData) GetSpeed() []float32 {
+	if x != nil {
+		return x.Speed
+	}
+	return nil
+}
+
 type PanchangDay struct {
 	state         protoimpl.MessageState    `protogen:"open.v1"`
 	Year          int32                     `protobuf:"varint,1,opt,name=year,proto3" json:"year,omitempty"`
@@ -356,6 +429,7 @@ type PanchangDay struct {
 	Marriage      []*Transit                `protobuf:"bytes,101,rep,name=marriage,proto3" json:"marriage,omitempty"` // suitable for marriage ceremony
 	Good          []*Transit                `protobuf:"bytes,102,rep,name=good,proto3" json:"good,omitempty"`         // general favourable timing
 	Bad           []*Transit                `protobuf:"bytes,103,rep,name=bad,proto3" json:"bad,omitempty"`           // general unauspicious timing
+	Planets       *PlanetData               `protobuf:"bytes,61,opt,name=planets,proto3" json:"planets,omitempty"`
 	Tags          []AstroMetas_PanchangTags `protobuf:"varint,201,rep,packed,name=tags,proto3,enum=astro.AstroMetas_PanchangTags" json:"tags,omitempty"`
 	unknownFields protoimpl.UnknownFields
 	sizeCache     protoimpl.SizeCache
@@ -363,7 +437,7 @@ type PanchangDay struct {
 
 func (x *PanchangDay) Reset() {
 	*x = PanchangDay{}
-	mi := &file_v1_astro_panchang_proto_msgTypes[4]
+	mi := &file_v1_astro_panchang_proto_msgTypes[5]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -375,7 +449,7 @@ func (x *PanchangDay) String() string {
 func (*PanchangDay) ProtoMessage() {}
 
 func (x *PanchangDay) ProtoReflect() protoreflect.Message {
-	mi := &file_v1_astro_panchang_proto_msgTypes[4]
+	mi := &file_v1_astro_panchang_proto_msgTypes[5]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -388,7 +462,7 @@ func (x *PanchangDay) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use PanchangDay.ProtoReflect.Descriptor instead.
 func (*PanchangDay) Descriptor() ([]byte, []int) {
-	return file_v1_astro_panchang_proto_rawDescGZIP(), []int{4}
+	return file_v1_astro_panchang_proto_rawDescGZIP(), []int{5}
 }
 
 func (x *PanchangDay) GetYear() int32 {
@@ -538,6 +612,13 @@ func (x *PanchangDay) GetBad() []*Transit {
 	return nil
 }
 
+func (x *PanchangDay) GetPlanets() *PlanetData {
+	if x != nil {
+		return x.Planets
+	}
+	return nil
+}
+
 func (x *PanchangDay) GetTags() []AstroMetas_PanchangTags {
 	if x != nil {
 		return x.Tags
@@ -558,7 +639,7 @@ type PanchangMonth struct {
 
 func (x *PanchangMonth) Reset() {
 	*x = PanchangMonth{}
-	mi := &file_v1_astro_panchang_proto_msgTypes[5]
+	mi := &file_v1_astro_panchang_proto_msgTypes[6]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -570,7 +651,7 @@ func (x *PanchangMonth) String() string {
 func (*PanchangMonth) ProtoMessage() {}
 
 func (x *PanchangMonth) ProtoReflect() protoreflect.Message {
-	mi := &file_v1_astro_panchang_proto_msgTypes[5]
+	mi := &file_v1_astro_panchang_proto_msgTypes[6]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -583,7 +664,7 @@ func (x *PanchangMonth) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use PanchangMonth.ProtoReflect.Descriptor instead.
 func (*PanchangMonth) Descriptor() ([]byte, []int) {
-	return file_v1_astro_panchang_proto_rawDescGZIP(), []int{5}
+	return file_v1_astro_panchang_proto_rawDescGZIP(), []int{6}
 }
 
 func (x *PanchangMonth) GetYear() int32 {
@@ -630,7 +711,7 @@ type PanchangMonthGetRequest struct {
 
 func (x *PanchangMonthGetRequest) Reset() {
 	*x = PanchangMonthGetRequest{}
-	mi := &file_v1_astro_panchang_proto_msgTypes[6]
+	mi := &file_v1_astro_panchang_proto_msgTypes[7]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -642,7 +723,7 @@ func (x *PanchangMonthGetRequest) String() string {
 func (*PanchangMonthGetRequest) ProtoMessage() {}
 
 func (x *PanchangMonthGetRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_v1_astro_panchang_proto_msgTypes[6]
+	mi := &file_v1_astro_panchang_proto_msgTypes[7]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -655,7 +736,7 @@ func (x *PanchangMonthGetRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use PanchangMonthGetRequest.ProtoReflect.Descriptor instead.
 func (*PanchangMonthGetRequest) Descriptor() ([]byte, []int) {
-	return file_v1_astro_panchang_proto_rawDescGZIP(), []int{6}
+	return file_v1_astro_panchang_proto_rawDescGZIP(), []int{7}
 }
 
 func (x *PanchangMonthGetRequest) GetBirthData() *BirthData {
@@ -674,7 +755,7 @@ type PanchangMonthGetResponse struct {
 
 func (x *PanchangMonthGetResponse) Reset() {
 	*x = PanchangMonthGetResponse{}
-	mi := &file_v1_astro_panchang_proto_msgTypes[7]
+	mi := &file_v1_astro_panchang_proto_msgTypes[8]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -686,7 +767,7 @@ func (x *PanchangMonthGetResponse) String() string {
 func (*PanchangMonthGetResponse) ProtoMessage() {}
 
 func (x *PanchangMonthGetResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_v1_astro_panchang_proto_msgTypes[7]
+	mi := &file_v1_astro_panchang_proto_msgTypes[8]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -699,7 +780,7 @@ func (x *PanchangMonthGetResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use PanchangMonthGetResponse.ProtoReflect.Descriptor instead.
 func (*PanchangMonthGetResponse) Descriptor() ([]byte, []int) {
-	return file_v1_astro_panchang_proto_rawDescGZIP(), []int{7}
+	return file_v1_astro_panchang_proto_rawDescGZIP(), []int{8}
 }
 
 func (x *PanchangMonthGetResponse) GetMonth() *PanchangMonth {
@@ -718,7 +799,7 @@ type PanchangDayGetRequest struct {
 
 func (x *PanchangDayGetRequest) Reset() {
 	*x = PanchangDayGetRequest{}
-	mi := &file_v1_astro_panchang_proto_msgTypes[8]
+	mi := &file_v1_astro_panchang_proto_msgTypes[9]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -730,7 +811,7 @@ func (x *PanchangDayGetRequest) String() string {
 func (*PanchangDayGetRequest) ProtoMessage() {}
 
 func (x *PanchangDayGetRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_v1_astro_panchang_proto_msgTypes[8]
+	mi := &file_v1_astro_panchang_proto_msgTypes[9]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -743,7 +824,7 @@ func (x *PanchangDayGetRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use PanchangDayGetRequest.ProtoReflect.Descriptor instead.
 func (*PanchangDayGetRequest) Descriptor() ([]byte, []int) {
-	return file_v1_astro_panchang_proto_rawDescGZIP(), []int{8}
+	return file_v1_astro_panchang_proto_rawDescGZIP(), []int{9}
 }
 
 func (x *PanchangDayGetRequest) GetBirthData() *BirthData {
@@ -762,7 +843,7 @@ type PanchangDayGetResponse struct {
 
 func (x *PanchangDayGetResponse) Reset() {
 	*x = PanchangDayGetResponse{}
-	mi := &file_v1_astro_panchang_proto_msgTypes[9]
+	mi := &file_v1_astro_panchang_proto_msgTypes[10]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -774,7 +855,7 @@ func (x *PanchangDayGetResponse) String() string {
 func (*PanchangDayGetResponse) ProtoMessage() {}
 
 func (x *PanchangDayGetResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_v1_astro_panchang_proto_msgTypes[9]
+	mi := &file_v1_astro_panchang_proto_msgTypes[10]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -787,7 +868,7 @@ func (x *PanchangDayGetResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use PanchangDayGetResponse.ProtoReflect.Descriptor instead.
 func (*PanchangDayGetResponse) Descriptor() ([]byte, []int) {
-	return file_v1_astro_panchang_proto_rawDescGZIP(), []int{9}
+	return file_v1_astro_panchang_proto_rawDescGZIP(), []int{10}
 }
 
 func (x *PanchangDayGetResponse) GetDay() *PanchangDay {
@@ -827,7 +908,13 @@ const file_v1_astro_panchang_proto_rawDesc = "" +
 	"\tguliKalam\x184 \x01(\v2\r.astro.KaalamR\tguliKalam\x12-\n" +
 	"\n" +
 	"yamaGandam\x186 \x01(\v2\r.astro.KaalamR\n" +
-	"yamaGandam\"\xc1\x06\n" +
+	"yamaGandam\"X\n" +
+	"\n" +
+	"PlanetData\x12\x10\n" +
+	"\x03lng\x18\x01 \x03(\x02R\x03lng\x12\x10\n" +
+	"\x03lat\x18\x02 \x03(\x02R\x03lat\x12\x10\n" +
+	"\x03dec\x18\x03 \x03(\x02R\x03dec\x12\x14\n" +
+	"\x05speed\x18\x04 \x03(\x02R\x05speed\"\xee\x06\n" +
 	"\vPanchangDay\x12\x12\n" +
 	"\x04year\x18\x01 \x01(\x05R\x04year\x12\x14\n" +
 	"\x05month\x18\x02 \x01(\x05R\x05month\x12\x10\n" +
@@ -853,7 +940,8 @@ const file_v1_astro_panchang_proto_rawDesc = "" +
 	"yamaGandam\x12*\n" +
 	"\bmarriage\x18e \x03(\v2\x0e.astro.TransitR\bmarriage\x12\"\n" +
 	"\x04good\x18f \x03(\v2\x0e.astro.TransitR\x04good\x12 \n" +
-	"\x03bad\x18g \x03(\v2\x0e.astro.TransitR\x03bad\x123\n" +
+	"\x03bad\x18g \x03(\v2\x0e.astro.TransitR\x03bad\x12+\n" +
+	"\aplanets\x18= \x01(\v2\x11.astro.PlanetDataR\aplanets\x123\n" +
 	"\x04tags\x18\xc9\x01 \x03(\x0e2\x1e.astro.AstroMetas.PanchangTagsR\x04tags\"\x9b\x01\n" +
 	"\rPanchangMonth\x12\x12\n" +
 	"\x04year\x18\x01 \x01(\x05R\x04year\x12\x14\n" +
@@ -885,30 +973,31 @@ func file_v1_astro_panchang_proto_rawDescGZIP() []byte {
 	return file_v1_astro_panchang_proto_rawDescData
 }
 
-var file_v1_astro_panchang_proto_msgTypes = make([]protoimpl.MessageInfo, 10)
+var file_v1_astro_panchang_proto_msgTypes = make([]protoimpl.MessageInfo, 11)
 var file_v1_astro_panchang_proto_goTypes = []any{
 	(*SunMoonEphimeris)(nil),         // 0: astro.SunMoonEphimeris
 	(*Transit)(nil),                  // 1: astro.Transit
 	(*Kaalam)(nil),                   // 2: astro.Kaalam
 	(*Transits)(nil),                 // 3: astro.Transits
-	(*PanchangDay)(nil),              // 4: astro.PanchangDay
-	(*PanchangMonth)(nil),            // 5: astro.PanchangMonth
-	(*PanchangMonthGetRequest)(nil),  // 6: astro.PanchangMonthGetRequest
-	(*PanchangMonthGetResponse)(nil), // 7: astro.PanchangMonthGetResponse
-	(*PanchangDayGetRequest)(nil),    // 8: astro.PanchangDayGetRequest
-	(*PanchangDayGetResponse)(nil),   // 9: astro.PanchangDayGetResponse
-	(*timestamppb.Timestamp)(nil),    // 10: google.protobuf.Timestamp
-	(*YogaIdentifier)(nil),           // 11: astro.YogaIdentifier
-	(*GeoLocation)(nil),              // 12: astro.GeoLocation
-	(AstroMetas_PanchangTags)(0),     // 13: astro.AstroMetas.PanchangTags
-	(*BirthData)(nil),                // 14: astro.BirthData
+	(*PlanetData)(nil),               // 4: astro.PlanetData
+	(*PanchangDay)(nil),              // 5: astro.PanchangDay
+	(*PanchangMonth)(nil),            // 6: astro.PanchangMonth
+	(*PanchangMonthGetRequest)(nil),  // 7: astro.PanchangMonthGetRequest
+	(*PanchangMonthGetResponse)(nil), // 8: astro.PanchangMonthGetResponse
+	(*PanchangDayGetRequest)(nil),    // 9: astro.PanchangDayGetRequest
+	(*PanchangDayGetResponse)(nil),   // 10: astro.PanchangDayGetResponse
+	(*timestamppb.Timestamp)(nil),    // 11: google.protobuf.Timestamp
+	(*YogaIdentifier)(nil),           // 12: astro.YogaIdentifier
+	(*GeoLocation)(nil),              // 13: astro.GeoLocation
+	(AstroMetas_PanchangTags)(0),     // 14: astro.AstroMetas.PanchangTags
+	(*BirthData)(nil),                // 15: astro.BirthData
 }
 var file_v1_astro_panchang_proto_depIdxs = []int32{
-	10, // 0: astro.Transit.transit:type_name -> google.protobuf.Timestamp
-	11, // 1: astro.Transit.yoga:type_name -> astro.YogaIdentifier
-	10, // 2: astro.Kaalam.startTime:type_name -> google.protobuf.Timestamp
-	10, // 3: astro.Kaalam.endTime:type_name -> google.protobuf.Timestamp
-	10, // 4: astro.Transits.startTime:type_name -> google.protobuf.Timestamp
+	11, // 0: astro.Transit.transit:type_name -> google.protobuf.Timestamp
+	12, // 1: astro.Transit.yoga:type_name -> astro.YogaIdentifier
+	11, // 2: astro.Kaalam.startTime:type_name -> google.protobuf.Timestamp
+	11, // 3: astro.Kaalam.endTime:type_name -> google.protobuf.Timestamp
+	11, // 4: astro.Transits.startTime:type_name -> google.protobuf.Timestamp
 	0,  // 5: astro.Transits.ephimeris:type_name -> astro.SunMoonEphimeris
 	1,  // 6: astro.Transits.stars:type_name -> astro.Transit
 	1,  // 7: astro.Transits.yogas:type_name -> astro.Transit
@@ -919,7 +1008,7 @@ var file_v1_astro_panchang_proto_depIdxs = []int32{
 	2,  // 12: astro.Transits.rahuKalam:type_name -> astro.Kaalam
 	2,  // 13: astro.Transits.guliKalam:type_name -> astro.Kaalam
 	2,  // 14: astro.Transits.yamaGandam:type_name -> astro.Kaalam
-	12, // 15: astro.PanchangDay.geo:type_name -> astro.GeoLocation
+	13, // 15: astro.PanchangDay.geo:type_name -> astro.GeoLocation
 	2,  // 16: astro.PanchangDay.sunRiseSet:type_name -> astro.Kaalam
 	2,  // 17: astro.PanchangDay.moonRiseSet:type_name -> astro.Kaalam
 	1,  // 18: astro.PanchangDay.stars:type_name -> astro.Transit
@@ -935,22 +1024,23 @@ var file_v1_astro_panchang_proto_depIdxs = []int32{
 	1,  // 28: astro.PanchangDay.marriage:type_name -> astro.Transit
 	1,  // 29: astro.PanchangDay.good:type_name -> astro.Transit
 	1,  // 30: astro.PanchangDay.bad:type_name -> astro.Transit
-	13, // 31: astro.PanchangDay.tags:type_name -> astro.AstroMetas.PanchangTags
-	12, // 32: astro.PanchangMonth.geo:type_name -> astro.GeoLocation
-	4,  // 33: astro.PanchangMonth.days:type_name -> astro.PanchangDay
-	14, // 34: astro.PanchangMonthGetRequest.birthData:type_name -> astro.BirthData
-	5,  // 35: astro.PanchangMonthGetResponse.month:type_name -> astro.PanchangMonth
-	14, // 36: astro.PanchangDayGetRequest.birthData:type_name -> astro.BirthData
-	4,  // 37: astro.PanchangDayGetResponse.day:type_name -> astro.PanchangDay
-	6,  // 38: astro.Panchang.GetMonth:input_type -> astro.PanchangMonthGetRequest
-	8,  // 39: astro.Panchang.GetDay:input_type -> astro.PanchangDayGetRequest
-	7,  // 40: astro.Panchang.GetMonth:output_type -> astro.PanchangMonthGetResponse
-	9,  // 41: astro.Panchang.GetDay:output_type -> astro.PanchangDayGetResponse
-	40, // [40:42] is the sub-list for method output_type
-	38, // [38:40] is the sub-list for method input_type
-	38, // [38:38] is the sub-list for extension type_name
-	38, // [38:38] is the sub-list for extension extendee
-	0,  // [0:38] is the sub-list for field type_name
+	4,  // 31: astro.PanchangDay.planets:type_name -> astro.PlanetData
+	14, // 32: astro.PanchangDay.tags:type_name -> astro.AstroMetas.PanchangTags
+	13, // 33: astro.PanchangMonth.geo:type_name -> astro.GeoLocation
+	5,  // 34: astro.PanchangMonth.days:type_name -> astro.PanchangDay
+	15, // 35: astro.PanchangMonthGetRequest.birthData:type_name -> astro.BirthData
+	6,  // 36: astro.PanchangMonthGetResponse.month:type_name -> astro.PanchangMonth
+	15, // 37: astro.PanchangDayGetRequest.birthData:type_name -> astro.BirthData
+	5,  // 38: astro.PanchangDayGetResponse.day:type_name -> astro.PanchangDay
+	7,  // 39: astro.Panchang.GetMonth:input_type -> astro.PanchangMonthGetRequest
+	9,  // 40: astro.Panchang.GetDay:input_type -> astro.PanchangDayGetRequest
+	8,  // 41: astro.Panchang.GetMonth:output_type -> astro.PanchangMonthGetResponse
+	10, // 42: astro.Panchang.GetDay:output_type -> astro.PanchangDayGetResponse
+	41, // [41:43] is the sub-list for method output_type
+	39, // [39:41] is the sub-list for method input_type
+	39, // [39:39] is the sub-list for extension type_name
+	39, // [39:39] is the sub-list for extension extendee
+	0,  // [0:39] is the sub-list for field type_name
 }
 
 func init() { file_v1_astro_panchang_proto_init() }
@@ -965,7 +1055,7 @@ func file_v1_astro_panchang_proto_init() {
 			GoPackagePath: reflect.TypeOf(x{}).PkgPath(),
 			RawDescriptor: unsafe.Slice(unsafe.StringData(file_v1_astro_panchang_proto_rawDesc), len(file_v1_astro_panchang_proto_rawDesc)),
 			NumEnums:      0,
-			NumMessages:   10,
+			NumMessages:   11,
 			NumExtensions: 0,
 			NumServices:   1,
 		},

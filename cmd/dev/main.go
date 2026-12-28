@@ -9,7 +9,7 @@ import (
 func main() {
 
 	test_dasa()
-	// test_newdasa()
+	test_newdasa()
 	// test_calendar()
 	// test_chart()
 	// test_calendar()

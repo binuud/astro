@@ -5,6 +5,7 @@ import (
 	"time"
 
 	astroV1 "github.com/binuud/astro/gen/go/v1/astro"
+
 	"github.com/sirupsen/logrus"
 )
 
@@ -111,6 +112,7 @@ func (p *Panchang) BuildPanchang() error {
 		}
 
 		ProcessPanchangDay(panchangDay)
+		p.SetPlanetsData(panchangDay)
 		panchangMonth.Days = append(panchangMonth.Days, panchangDay)
 
 		dayCount++
@@ -235,4 +237,47 @@ func (p *Panchang) GetTransitingObjects(curIndex int, startTime time.Time, endTi
 
 	}
 	return curIndex, newTransits
+}
+
+func (p *Panchang) SetPlanetsData(astroDay *astroV1.PanchangDay) {
+	chart, err := NewAstroChart(&astroV1.BirthData{
+		Tob: &astroV1.TobData{
+			D:    astroDay.Day,
+			M:    astroDay.Month,
+			Y:    astroDay.Year,
+			Hour: 12,
+			Min:  00,
+			Sec:  00,
+			Zone: "Asia/Kolkata",
+		},
+		Pob: &astroV1.PobData{
+			City: "Chennai",
+			Lat:  13.08,
+			Long: 80.7,
+		},
+	})
+	if err != nil {
+		logrus.Fatalf("Cannot prepare chart err(%v)", err)
+	}
+	planetNames := []string{"asc", "sun", "moon", "mars", "mercury", "jupiter", "venus", "saturn", "rahu", "ketu", "neptune", "uranus", "pluto"}
+	lng := make([]float32, len(planetNames))
+	dec := make([]float32, len(planetNames))
+	lat := make([]float32, len(planetNames))
+	speed := make([]float32, len(planetNames))
+	count := 0
+	for _, planetName := range planetNames {
+		planet := chart.Planets.PlanetsMap[planetName]
+		lng[count] = float32(planet.Longitude)
+		lat[count] = float32(planet.Latitude)
+		dec[count] = float32(planet.Declination)
+		speed[count] = float32(planet.Speed)
+		count++
+	}
+	astroDay.Planets = &astroV1.PlanetData{
+		Lng:   lng,
+		Lat:   lat,
+		Dec:   dec,
+		Speed: speed,
+	}
+
 }
