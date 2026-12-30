@@ -13,6 +13,7 @@
 package astro
 
 import (
+	_ "google.golang.org/genproto/googleapis/api/annotations"
 	protoreflect "google.golang.org/protobuf/reflect/protoreflect"
 	protoimpl "google.golang.org/protobuf/runtime/protoimpl"
 	timestamppb "google.golang.org/protobuf/types/known/timestamppb"
@@ -85,11 +86,12 @@ func (Metadata_ChartType) EnumDescriptor() ([]byte, []int) {
 
 type Metadata struct {
 	state          protoimpl.MessageState `protogen:"open.v1"`
-	Uid            string                 `protobuf:"bytes,1,opt,name=uid,proto3" json:"uid,omitempty"`             // UUID for the object
-	Name           string                 `protobuf:"bytes,2,opt,name=name,proto3" json:"name,omitempty"`           // name of the object
-	Owner          string                 `protobuf:"bytes,3,opt,name=owner,proto3" json:"owner,omitempty"`         // owner UUID of the object (user UUID)
-	Tenancy        string                 `protobuf:"bytes,4,opt,name=tenancy,proto3" json:"tenancy,omitempty"`     // tenant UUID of the object
-	ParentUid      string                 `protobuf:"bytes,5,opt,name=parentUid,proto3" json:"parentUid,omitempty"` // parent uuid
+	Uid            string                 `protobuf:"bytes,1,opt,name=uid,proto3" json:"uid,omitempty"`   // UUID for the object
+	Name           string                 `protobuf:"bytes,2,opt,name=name,proto3" json:"name,omitempty"` // name of the object
+	FileName       string                 `protobuf:"bytes,3,opt,name=fileName,proto3" json:"fileName,omitempty"`
+	Owner          string                 `protobuf:"bytes,4,opt,name=owner,proto3" json:"owner,omitempty"`         // owner UUID of the object (user UUID)
+	Tenancy        string                 `protobuf:"bytes,5,opt,name=tenancy,proto3" json:"tenancy,omitempty"`     // tenant UUID of the object
+	ParentUid      string                 `protobuf:"bytes,6,opt,name=parentUid,proto3" json:"parentUid,omitempty"` // parent uuid
 	DataEncryption bool                   `protobuf:"varint,21,opt,name=dataEncryption,proto3" json:"dataEncryption,omitempty"`
 	Labels         map[string]string      `protobuf:"bytes,51,rep,name=labels,proto3" json:"labels,omitempty" protobuf_key:"bytes,1,opt,name=key" protobuf_val:"bytes,2,opt,name=value"`
 	Annotations    map[string]string      `protobuf:"bytes,52,rep,name=annotations,proto3" json:"annotations,omitempty" protobuf_key:"bytes,1,opt,name=key" protobuf_val:"bytes,2,opt,name=value"`
@@ -140,6 +142,13 @@ func (x *Metadata) GetUid() string {
 func (x *Metadata) GetName() string {
 	if x != nil {
 		return x.Name
+	}
+	return ""
+}
+
+func (x *Metadata) GetFileName() string {
+	if x != nil {
+		return x.FileName
 	}
 	return ""
 }
@@ -1011,13 +1020,14 @@ var File_v1_astro_astro_proto protoreflect.FileDescriptor
 
 const file_v1_astro_astro_proto_rawDesc = "" +
 	"\n" +
-	"\x14v1/astro/astro.proto\x12\x05astro\x1a\x1fgoogle/protobuf/timestamp.proto\x1a\x14v1/astro/metas.proto\x1a\x14v1/astro/dasha.proto\"\x96\x05\n" +
+	"\x14v1/astro/astro.proto\x12\x05astro\x1a\x1fgoogle/protobuf/timestamp.proto\x1a\x14v1/astro/metas.proto\x1a\x14v1/astro/dasha.proto\x1a\x1cgoogle/api/annotations.proto\"\xb2\x05\n" +
 	"\bMetadata\x12\x10\n" +
 	"\x03uid\x18\x01 \x01(\tR\x03uid\x12\x12\n" +
-	"\x04name\x18\x02 \x01(\tR\x04name\x12\x14\n" +
-	"\x05owner\x18\x03 \x01(\tR\x05owner\x12\x18\n" +
-	"\atenancy\x18\x04 \x01(\tR\atenancy\x12\x1c\n" +
-	"\tparentUid\x18\x05 \x01(\tR\tparentUid\x12&\n" +
+	"\x04name\x18\x02 \x01(\tR\x04name\x12\x1a\n" +
+	"\bfileName\x18\x03 \x01(\tR\bfileName\x12\x14\n" +
+	"\x05owner\x18\x04 \x01(\tR\x05owner\x12\x18\n" +
+	"\atenancy\x18\x05 \x01(\tR\atenancy\x12\x1c\n" +
+	"\tparentUid\x18\x06 \x01(\tR\tparentUid\x12&\n" +
 	"\x0edataEncryption\x18\x15 \x01(\bR\x0edataEncryption\x123\n" +
 	"\x06labels\x183 \x03(\v2\x1b.astro.Metadata.LabelsEntryR\x06labels\x12B\n" +
 	"\vannotations\x184 \x03(\v2 .astro.Metadata.AnnotationsEntryR\vannotations\x128\n" +
@@ -1107,12 +1117,13 @@ const file_v1_astro_astro_proto_rawDesc = "" +
 	"\x05astro\x18\x01 \x03(\v2\x12.astro.AstroObjectR\x05astro\x121\n" +
 	"\n" +
 	"pagination\x18\x02 \x01(\v2\x11.astro.PaginationR\n" +
-	"pagination2\xfc\x01\n" +
-	"\x05Astro\x12?\n" +
-	"\x06Create\x12\x18.astro.UserCreateRequest\x1a\x19.astro.UserCreateResponse\"\x00\x12?\n" +
-	"\x06Update\x12\x18.astro.UserUpdateRequest\x1a\x19.astro.UserUpdateResponse\"\x00\x126\n" +
-	"\x03Get\x12\x15.astro.UserGetRequest\x1a\x16.astro.UserGetResponse\"\x00\x129\n" +
-	"\x04List\x12\x16.astro.UserListRequest\x1a\x17.astro.UserListResponse\"\x00B/Z-github.com/dronasys-com/astro/gen/go/v1/astrob\x06proto3"
+	"pagination2\xb1\x03\n" +
+	"\x05Astro\x12Z\n" +
+	"\x06Create\x12\x18.astro.UserCreateRequest\x1a\x19.astro.UserCreateResponse\"\x1b\x82\xd3\xe4\x93\x02\x15:\x01*\"\x10/v1/astro/create\x12Z\n" +
+	"\x06Update\x12\x18.astro.UserUpdateRequest\x1a\x19.astro.UserUpdateResponse\"\x1b\x82\xd3\xe4\x93\x02\x15:\x01*\"\x10/v1/astro/update\x12R\n" +
+	"\x05Check\x12\x15.astro.UserGetRequest\x1a\x16.astro.UserGetResponse\"\x1a\x82\xd3\xe4\x93\x02\x14:\x01*\"\x0f/v1/astro/check\x12K\n" +
+	"\x03Get\x12\x15.astro.UserGetRequest\x1a\x16.astro.UserGetResponse\"\x15\x82\xd3\xe4\x93\x02\x0f\x12\r/v1/astro/get\x12O\n" +
+	"\x04List\x12\x16.astro.UserListRequest\x1a\x17.astro.UserListResponse\"\x16\x82\xd3\xe4\x93\x02\x10\x12\x0e/v1/astro/listB/Z-github.com/dronasys-com/astro/gen/go/v1/astrob\x06proto3"
 
 var (
 	file_v1_astro_astro_proto_rawDescOnce sync.Once
@@ -1173,14 +1184,16 @@ var file_v1_astro_astro_proto_depIdxs = []int32{
 	3,  // 19: astro.Planets.PlanetsMapEntry.value:type_name -> astro.PlanetDetails
 	6,  // 20: astro.Astro.Create:input_type -> astro.UserCreateRequest
 	8,  // 21: astro.Astro.Update:input_type -> astro.UserUpdateRequest
-	10, // 22: astro.Astro.Get:input_type -> astro.UserGetRequest
-	12, // 23: astro.Astro.List:input_type -> astro.UserListRequest
-	7,  // 24: astro.Astro.Create:output_type -> astro.UserCreateResponse
-	9,  // 25: astro.Astro.Update:output_type -> astro.UserUpdateResponse
-	11, // 26: astro.Astro.Get:output_type -> astro.UserGetResponse
-	13, // 27: astro.Astro.List:output_type -> astro.UserListResponse
-	24, // [24:28] is the sub-list for method output_type
-	20, // [20:24] is the sub-list for method input_type
+	10, // 22: astro.Astro.Check:input_type -> astro.UserGetRequest
+	10, // 23: astro.Astro.Get:input_type -> astro.UserGetRequest
+	12, // 24: astro.Astro.List:input_type -> astro.UserListRequest
+	7,  // 25: astro.Astro.Create:output_type -> astro.UserCreateResponse
+	9,  // 26: astro.Astro.Update:output_type -> astro.UserUpdateResponse
+	11, // 27: astro.Astro.Check:output_type -> astro.UserGetResponse
+	11, // 28: astro.Astro.Get:output_type -> astro.UserGetResponse
+	13, // 29: astro.Astro.List:output_type -> astro.UserListResponse
+	25, // [25:30] is the sub-list for method output_type
+	20, // [20:25] is the sub-list for method input_type
 	20, // [20:20] is the sub-list for extension type_name
 	20, // [20:20] is the sub-list for extension extendee
 	0,  // [0:20] is the sub-list for field type_name

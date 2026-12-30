@@ -27,6 +27,7 @@ const _ = grpc.SupportPackageIsVersion9
 const (
 	Astro_Create_FullMethodName = "/astro.Astro/Create"
 	Astro_Update_FullMethodName = "/astro.Astro/Update"
+	Astro_Check_FullMethodName  = "/astro.Astro/Check"
 	Astro_Get_FullMethodName    = "/astro.Astro/Get"
 	Astro_List_FullMethodName   = "/astro.Astro/List"
 )
@@ -35,9 +36,15 @@ const (
 //
 // For semantics around ctx use and closing/ending streaming RPCs, please refer to https://pkg.go.dev/google.golang.org/grpc/?tab=doc#ClientConn.NewStream.
 type AstroClient interface {
+	// create new entry with place and birth details
 	Create(ctx context.Context, in *UserCreateRequest, opts ...grpc.CallOption) (*UserCreateResponse, error)
+	// update place and birth details
 	Update(ctx context.Context, in *UserUpdateRequest, opts ...grpc.CallOption) (*UserUpdateResponse, error)
+	// check chart for a given date and time
+	Check(ctx context.Context, in *UserGetRequest, opts ...grpc.CallOption) (*UserGetResponse, error)
+	// get chart and dasa
 	Get(ctx context.Context, in *UserGetRequest, opts ...grpc.CallOption) (*UserGetResponse, error)
+	// list all charts of user/global charts
 	List(ctx context.Context, in *UserListRequest, opts ...grpc.CallOption) (*UserListResponse, error)
 }
 
@@ -69,6 +76,16 @@ func (c *astroClient) Update(ctx context.Context, in *UserUpdateRequest, opts ..
 	return out, nil
 }
 
+func (c *astroClient) Check(ctx context.Context, in *UserGetRequest, opts ...grpc.CallOption) (*UserGetResponse, error) {
+	cOpts := append([]grpc.CallOption{grpc.StaticMethod()}, opts...)
+	out := new(UserGetResponse)
+	err := c.cc.Invoke(ctx, Astro_Check_FullMethodName, in, out, cOpts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 func (c *astroClient) Get(ctx context.Context, in *UserGetRequest, opts ...grpc.CallOption) (*UserGetResponse, error) {
 	cOpts := append([]grpc.CallOption{grpc.StaticMethod()}, opts...)
 	out := new(UserGetResponse)
@@ -93,9 +110,15 @@ func (c *astroClient) List(ctx context.Context, in *UserListRequest, opts ...grp
 // All implementations must embed UnimplementedAstroServer
 // for forward compatibility.
 type AstroServer interface {
+	// create new entry with place and birth details
 	Create(context.Context, *UserCreateRequest) (*UserCreateResponse, error)
+	// update place and birth details
 	Update(context.Context, *UserUpdateRequest) (*UserUpdateResponse, error)
+	// check chart for a given date and time
+	Check(context.Context, *UserGetRequest) (*UserGetResponse, error)
+	// get chart and dasa
 	Get(context.Context, *UserGetRequest) (*UserGetResponse, error)
+	// list all charts of user/global charts
 	List(context.Context, *UserListRequest) (*UserListResponse, error)
 	mustEmbedUnimplementedAstroServer()
 }
@@ -112,6 +135,9 @@ func (UnimplementedAstroServer) Create(context.Context, *UserCreateRequest) (*Us
 }
 func (UnimplementedAstroServer) Update(context.Context, *UserUpdateRequest) (*UserUpdateResponse, error) {
 	return nil, status.Error(codes.Unimplemented, "method Update not implemented")
+}
+func (UnimplementedAstroServer) Check(context.Context, *UserGetRequest) (*UserGetResponse, error) {
+	return nil, status.Error(codes.Unimplemented, "method Check not implemented")
 }
 func (UnimplementedAstroServer) Get(context.Context, *UserGetRequest) (*UserGetResponse, error) {
 	return nil, status.Error(codes.Unimplemented, "method Get not implemented")
@@ -176,6 +202,24 @@ func _Astro_Update_Handler(srv interface{}, ctx context.Context, dec func(interf
 	return interceptor(ctx, in, info, handler)
 }
 
+func _Astro_Check_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(UserGetRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(AstroServer).Check(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: Astro_Check_FullMethodName,
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(AstroServer).Check(ctx, req.(*UserGetRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 func _Astro_Get_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
 	in := new(UserGetRequest)
 	if err := dec(in); err != nil {
@@ -226,6 +270,10 @@ var Astro_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "Update",
 			Handler:    _Astro_Update_Handler,
+		},
+		{
+			MethodName: "Check",
+			Handler:    _Astro_Check_Handler,
 		},
 		{
 			MethodName: "Get",

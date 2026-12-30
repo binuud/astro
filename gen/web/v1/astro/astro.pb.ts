@@ -20,6 +20,7 @@ export enum MetadataChartType {
 export type Metadata = {
   uid?: string
   name?: string
+  fileName?: string
   owner?: string
   tenancy?: string
   parentUid?: string
@@ -115,15 +116,18 @@ export type UserListResponse = {
 
 export class Astro {
   static Create(req: UserCreateRequest, initReq?: fm.InitReq): Promise<UserCreateResponse> {
-    return fm.fetchReq<UserCreateRequest, UserCreateResponse>(`/astro.Astro/Create`, {...initReq, method: "POST", body: JSON.stringify(req, fm.replacer)})
+    return fm.fetchReq<UserCreateRequest, UserCreateResponse>(`/v1/astro/create`, {...initReq, method: "POST", body: JSON.stringify(req, fm.replacer)})
   }
   static Update(req: UserUpdateRequest, initReq?: fm.InitReq): Promise<UserUpdateResponse> {
-    return fm.fetchReq<UserUpdateRequest, UserUpdateResponse>(`/astro.Astro/Update`, {...initReq, method: "POST", body: JSON.stringify(req, fm.replacer)})
+    return fm.fetchReq<UserUpdateRequest, UserUpdateResponse>(`/v1/astro/update`, {...initReq, method: "POST", body: JSON.stringify(req, fm.replacer)})
+  }
+  static Check(req: UserGetRequest, initReq?: fm.InitReq): Promise<UserGetResponse> {
+    return fm.fetchReq<UserGetRequest, UserGetResponse>(`/v1/astro/check`, {...initReq, method: "POST", body: JSON.stringify(req, fm.replacer)})
   }
   static Get(req: UserGetRequest, initReq?: fm.InitReq): Promise<UserGetResponse> {
-    return fm.fetchReq<UserGetRequest, UserGetResponse>(`/astro.Astro/Get`, {...initReq, method: "POST", body: JSON.stringify(req, fm.replacer)})
+    return fm.fetchReq<UserGetRequest, UserGetResponse>(`/v1/astro/get?${fm.renderURLSearchParams(req, [])}`, {...initReq, method: "GET"})
   }
   static List(req: UserListRequest, initReq?: fm.InitReq): Promise<UserListResponse> {
-    return fm.fetchReq<UserListRequest, UserListResponse>(`/astro.Astro/List`, {...initReq, method: "POST", body: JSON.stringify(req, fm.replacer)})
+    return fm.fetchReq<UserListRequest, UserListResponse>(`/v1/astro/list?${fm.renderURLSearchParams(req, [])}`, {...initReq, method: "GET"})
   }
 }

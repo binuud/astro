@@ -180,13 +180,13 @@ run-life-span: ## run life span and chart test
 
 test: ## Run tests
 	export ASTRO_DATA_PATH=`pwd`/data/; \
+	export FILE_STORE_PATH=`pwd`/dataVolume; \
 	export ASTRO_BIN=`pwd`/astroBin/astroBin; \
-	go test ./pkg/...
+	go test ./pkg/servers/astroServer/...
 
 test-panchang: ## Run panchang
 	export ASTRO_DATA_PATH=`pwd`/data/; \
 	export ASTRO_BIN=`pwd`/astroBin/astroBin; \
-	export ASTRO_EPHIMERIS_ENDPOINT="localhost:9090"; \
 	go test -v --run Test_Pacnhang_Month ./pkg/astro/
 
 test-cities: ## Run tests

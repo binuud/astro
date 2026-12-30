@@ -5,6 +5,103 @@ info:
   title: ""
   version: ""
 paths:
+  /v1/astro/check:
+    post:
+      operationId: check
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/UserGetRequest'
+        required: true
+      responses:
+        "200":
+          description: astro.Astro.Check response
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/UserGetResponse'
+  /v1/astro/create:
+    post:
+      operationId: create
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/UserCreateRequest'
+        required: true
+      responses:
+        "200":
+          description: astro.Astro.Create response
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/UserCreateResponse'
+  /v1/astro/get:
+    get:
+      operationId: get
+      parameters:
+        - name: name
+          in: query
+          schema:
+            type: string
+        - name: uuid
+          in: query
+          schema:
+            type: string
+      responses:
+        "200":
+          description: astro.Astro.Get response
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/UserGetResponse'
+  /v1/astro/list:
+    get:
+      operationId: list
+      parameters:
+        - name: pagination.current
+          in: query
+          schema:
+            type: integer
+            format: int64
+        - name: pagination.perPage
+          in: query
+          schema:
+            type: integer
+            format: int64
+        - name: pagination.total
+          in: query
+          schema:
+            type: integer
+            format: int64
+        - name: uuid
+          in: query
+          schema:
+            type: string
+      responses:
+        "200":
+          description: astro.Astro.List response
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/UserListResponse'
+  /v1/astro/update:
+    post:
+      operationId: update
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/UserUpdateRequest'
+        required: true
+      responses:
+        "200":
+          description: astro.Astro.Update response
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/UserUpdateResponse'
   /v1/cities/get:
     get:
       operationId: get
@@ -310,6 +407,28 @@ components:
         - "Sivaratri"
         - "Mahasivaratri"
         - "MarriageMuhurta"
+    AstroObject:
+      type: object
+      properties:
+        metadata:
+          $ref: '#/components/schemas/Metadata'
+        birthData:
+          $ref: '#/components/schemas/BirthData'
+        planets:
+          $ref: '#/components/schemas/Planets'
+        dashas:
+          type: array
+          items:
+            $ref: '#/components/schemas/DashaItem'
+    BirthData:
+      type: object
+      properties:
+        tob:
+          $ref: '#/components/schemas/TobData'
+          description: Date of birth
+        pob:
+          $ref: '#/components/schemas/PobData'
+          description: Place of Birth
     CitiesGetResponse:
       type: object
       properties:
@@ -354,6 +473,83 @@ components:
           type: string
         index:
           description: positional index
+          type: integer
+          format: int64
+    DashaItem:
+      type: object
+      properties:
+        name:
+          type: string
+        level:
+          description: denotes the level of recursion
+          type: integer
+          format: int32
+        startTime:
+          type: string
+          format: date-time
+        endTime:
+          type: string
+          format: date-time
+        dashas:
+          type: array
+          items:
+            $ref: '#/components/schemas/DashaItem'
+    Metadata:
+      type: object
+      properties:
+        uid:
+          description: UUID for the object
+          type: string
+        name:
+          description: name of the object
+          type: string
+        fileName:
+          type: string
+        owner:
+          description: owner UUID of the object (user UUID)
+          type: string
+        tenancy:
+          description: tenant UUID of the object
+          type: string
+        parentUid:
+          description: parent uuid
+          type: string
+        dataEncryption:
+          type: boolean
+        labels:
+          type: object
+          additionalProperties:
+            type: string
+        annotations:
+          type: object
+          additionalProperties:
+            type: string
+        createdAt:
+          type: string
+          format: date-time
+        updatedAt:
+          type: string
+          format: date-time
+        chartType:
+          $ref: '#/components/schemas/Metadata.ChartType'
+    Metadata.ChartType:
+      type: string
+      enum:
+        - "IgnoreChartType"
+        - "Self"
+        - "Global"
+        - "Client"
+        - "Test"
+    Pagination:
+      type: object
+      properties:
+        total:
+          type: integer
+          format: int64
+        current:
+          type: integer
+          format: int64
+        perPage:
           type: integer
           format: int64
     PanchangDay:
@@ -462,6 +658,15 @@ components:
       properties:
         month:
           $ref: '#/components/schemas/PanchangMonth'
+    Planets:
+      type: object
+      properties:
+        ephimeris:
+          type: string
+        planetsMap:
+          type: object
+          additionalProperties:
+            $ref: '#/components/schemas/PlanetDetails'
     Transit:
       type: object
       properties:
@@ -475,3 +680,48 @@ components:
         yoga:
           $ref: '#/components/schemas/YogaIdentifier'
           description: each transit can have a yoga associated with it,
+    UserCreateRequest:
+      type: object
+      properties:
+        metadata:
+          $ref: '#/components/schemas/Metadata'
+        birthData:
+          $ref: '#/components/schemas/BirthData'
+    UserCreateResponse:
+      type: object
+      properties:
+        astro:
+          $ref: '#/components/schemas/AstroObject'
+    UserGetRequest:
+      type: object
+      properties:
+        uuid:
+          type: string
+        name:
+          type: string
+    UserGetResponse:
+      type: object
+      properties:
+        astro:
+          $ref: '#/components/schemas/AstroObject'
+    UserListResponse:
+      type: object
+      properties:
+        astro:
+          type: array
+          items:
+            $ref: '#/components/schemas/AstroObject'
+        pagination:
+          $ref: '#/components/schemas/Pagination'
+    UserUpdateRequest:
+      type: object
+      properties:
+        uuid:
+          type: string
+        birthData:
+          $ref: '#/components/schemas/BirthData'
+    UserUpdateResponse:
+      type: object
+      properties:
+        astro:
+          $ref: '#/components/schemas/AstroObject'
