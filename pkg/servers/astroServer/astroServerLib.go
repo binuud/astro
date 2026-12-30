@@ -171,8 +171,8 @@ func ListRecords(pagination *astroV1.Pagination) ([]*astroV1.AstroObject, error)
 
 	charts := []*astroV1.AstroObject{}
 
-	folderPath := fmt.Sprintf("%s/%s", datalayer.GetStoreDirectory(), CHARTS_DIRECTORY)
-	files, err := datalayer.ListFolder(folderPath, ".yaml")
+	// folderPath := fmt.Sprintf("%s/%s", datalayer.GetStoreDirectory(), CHARTS_DIRECTORY)
+	files, err := datalayer.ListFolder(CHARTS_DIRECTORY, ".yaml")
 	if err != nil {
 		return nil, err
 	}
@@ -181,10 +181,12 @@ func ListRecords(pagination *astroV1.Pagination) ([]*astroV1.AstroObject, error)
 	for _, item := range files {
 		result := strings.Split(item, "--")
 		if len(result) == 2 {
+			uid := strings.ReplaceAll(result[1], ".yaml", "")
 			astroObj := &astroV1.AstroObject{
 				Metadata: &astroV1.Metadata{
-					Uid:  result[1],
-					Name: result[0],
+					Uid:      uid,
+					Name:     result[0],
+					FileName: item,
 				},
 			}
 			charts = append(charts, astroObj)
@@ -194,13 +196,20 @@ func ListRecords(pagination *astroV1.Pagination) ([]*astroV1.AstroObject, error)
 }
 
 func SaveAstroChart(astroObject *astroV1.AstroObject) error {
-	fileName := fmt.Sprintf("%s--%s.yaml", astroObject.Metadata.Name, astroObject.Metadata.Uid)
-	filePath := datalayer.GetFileAbsolutePath(CHARTS_DIRECTORY, fileName)
+	astroObject.Metadata.FileName = fmt.Sprintf("%s--%s.yaml", astroObject.Metadata.Name, astroObject.Metadata.Uid)
+	filePath := datalayer.GetFileAbsolutePath(CHARTS_DIRECTORY, astroObject.Metadata.FileName)
 	return datalayer.SaveProtoYAML(filePath, astroObject)
 }
 
 func GetRecord(uuid string, name string) (*astroV1.AstroObject, error) {
 	fileName := fmt.Sprintf("%s--%s.yaml", name, uuid)
+	filePath := datalayer.GetFileAbsolutePath(CHARTS_DIRECTORY, fileName)
+	astroObject := &astroV1.AstroObject{}
+	err := datalayer.ReadProtoYAML(filePath, astroObject)
+	return astroObject, err
+}
+
+func GetRecordFromFile(fileName string) (*astroV1.AstroObject, error) {
 	filePath := datalayer.GetFileAbsolutePath(CHARTS_DIRECTORY, fileName)
 	astroObject := &astroV1.AstroObject{}
 	err := datalayer.ReadProtoYAML(filePath, astroObject)

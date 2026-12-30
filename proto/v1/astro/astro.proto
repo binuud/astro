@@ -12,13 +12,17 @@ import "google/protobuf/timestamp.proto";
 import "v1/astro/metas.proto";
 import "v1/astro/dasha.proto";
 
+// for http annotations
+import "google/api/annotations.proto";
+
 message Metadata {
 
   string uid = 1;       // UUID for the object
   string name = 2;      // name of the object
-  string owner = 3;     // owner UUID of the object (user UUID)
-  string tenancy = 4;   // tenant UUID of the object
-  string parentUid = 5; // parent uuid
+  string fileName = 3;
+  string owner = 4;     // owner UUID of the object (user UUID)
+  string tenancy = 5;   // tenant UUID of the object
+  string parentUid = 6; // parent uuid
 
   bool dataEncryption = 21;
   map<string, string> labels = 51;
@@ -88,13 +92,39 @@ message AstroObject {
 }
 
 service Astro {
+  // create new entry with place and birth details
   rpc Create(UserCreateRequest) returns (UserCreateResponse) {
-  } // update place and birth details
+    option (google.api.http) = {
+      post : "/v1/astro/create"
+      body: "*"
+    };
+  } 
+  // update place and birth details
   rpc Update(UserUpdateRequest) returns (UserUpdateResponse) {
-  } // update place and birth details
-  rpc Get(UserGetRequest) returns (UserGetResponse) {} // get chart and dasa
+    option (google.api.http) = {
+      post : "/v1/astro/update"
+      body: "*"
+    };
+  }
+  // check chart for a given date and time
+  rpc Check(UserGetRequest) returns (UserGetResponse) {
+    option (google.api.http) = {
+      post : "/v1/astro/check"
+      body: "*"
+    };
+  }  
+  // get chart and dasa
+  rpc Get(UserGetRequest) returns (UserGetResponse) {
+    option (google.api.http) = {
+      get : "/v1/astro/get"
+    };
+  } 
+  // list all charts of user/global charts
   rpc List(UserListRequest) returns (UserListResponse) {
-  } // list all charts of user/global charts
+    option (google.api.http) = {
+      get : "/v1/astro/list"
+    };
+  } 
 }
 
 message UserCreateRequest {
