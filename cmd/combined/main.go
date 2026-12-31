@@ -2,8 +2,10 @@ package main
 
 import (
 	"context"
+	"embed"
 	"flag"
 	"fmt"
+	"io/fs"
 	"net"
 	"net/http"
 
@@ -12,17 +14,47 @@ import (
 	"github.com/binuud/astro/pkg/servers/citiesServer"
 	"github.com/binuud/astro/pkg/servers/ephimerisServer"
 	"github.com/binuud/astro/pkg/servers/panchangServer"
+	spahttpserver "github.com/binuud/watchdog/pkg/spaHttpServer"
 	"github.com/grpc-ecosystem/grpc-gateway/v2/runtime"
+	"github.com/rs/cors"
+	"github.com/sirupsen/logrus"
 	log "github.com/sirupsen/logrus"
 	"google.golang.org/grpc"
 	"google.golang.org/grpc/credentials/insecure"
 	"google.golang.org/grpc/reflection"
 )
 
+//go:embed ui/*
+var embeddedFiles embed.FS
+
 var (
 	server_grpc_port = flag.Int("grpc_port", 9090, "Astro Calculations GRPC Serverport, no token required unsecured")
 	server_http_port = flag.Int("http_port", 9080, "Astro Calculations HTTP Server port, no token required unsecured")
 )
+
+func serveUI() *http.ServeMux {
+
+	// Strip the "ui" prefix from the embedded paths
+	// so we don't have to include "/ui/" in your URLs.
+	uiFS, err := fs.Sub(embeddedFiles, "ui")
+	if err != nil {
+		panic(err)
+	}
+
+	// Initialize our SPA handler wrapper
+	handler := spahttpserver.SpaFileSystem{
+		BaseFS:    uiFS,
+		IndexPath: "index.html",
+	}
+
+	httpMux := http.NewServeMux()
+
+	httpMux.Handle("/", handler)
+
+	logrus.Infof("Server directory %s -> %s", "/", ".")
+
+	return httpMux
+}
 
 // starting the http server from the GPRC generated code
 func runHtppServer() {
@@ -53,11 +85,27 @@ func runHtppServer() {
 		log.Fatalln(err)
 	}
 
+	httpMux := serveUI()
+	httpMux.Handle("/api/", http.StripPrefix("/api", gwMux))
+
+	// Configure CORS options as needed
+	corsEnabledMux := cors.New(cors.Options{
+		AllowedOrigins:   []string{"*"}, // Replace "*" with specific origin(s) for production
+		AllowedMethods:   []string{"GET", "POST", "PUT", "DELETE", "OPTIONS"},
+		AllowedHeaders:   []string{"Authorization", "Content-Type"}, // []string{"Authorization", "Content-Type", "Accept"},
+		AllowCredentials: true,
+		Debug:            false, // Set to true to trace CORS errors in console
+	})
+
+	corsEnabledHandler := corsEnabledMux.Handler(httpMux)
+
 	gwServer := &http.Server{
 		Addr:    fmt.Sprintf("0.0.0.0:%d", *server_http_port),
-		Handler: gwMux,
+		Handler: corsEnabledHandler,
 	}
-
+	logrus.Infof("Server directory %s -> %s", "/", "UI server")
+	logrus.Infof("Server directory %s -> %s", "/api/", "panchang server")
+	logrus.Infof("Server directory %s -> %s", "/api/", "astro server")
 	log.Infof("HTTP server started on port %v", *server_http_port)
 	// Start HTTP server (and proxy calls to gRPC server endpoint)
 	log.Fatalln(gwServer.ListenAndServe())

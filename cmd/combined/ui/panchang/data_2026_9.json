@@ -1,0 +1,5645 @@
+{
+    "month": {
+        "year": 2026,
+        "month": 9,
+        "zone": "Asia/Kolkata",
+        "geo": null,
+        "days": [
+            {
+                "year": 2026,
+                "month": 9,
+                "day": 1,
+                "zone": "Asia/Kolkata",
+                "geo": null,
+                "weekday": 2,
+                "sunRiseSet": null,
+                "moonRiseSet": null,
+                "stars": [
+                    {
+                        "name": 27,
+                        "transit": "2026-08-30T22:15:00Z",
+                        "yoga": {
+                            "type": "StarWeekdayYoga",
+                            "yogaStarWeekday": {
+                                "name": "Subha",
+                                "yoga": "Subha",
+                                "nature": "Benefic",
+                                "desc": ""
+                            }
+                        }
+                    },
+                    {
+                        "name": 1,
+                        "transit": "2026-08-31T21:54:00Z",
+                        "yoga": {
+                            "type": "StarWeekdayYoga",
+                            "yogaStarWeekday": {
+                                "name": "Amrita",
+                                "yoga": "Amrita",
+                                "nature": "Benefic",
+                                "desc": ""
+                            }
+                        }
+                    }
+                ],
+                "yogas": [
+                    {
+                        "name": 10,
+                        "transit": "2026-08-30T22:15:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 11,
+                        "transit": "2026-08-31T20:20:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 12,
+                        "transit": "2026-09-01T18:08:00Z",
+                        "yoga": null
+                    }
+                ],
+                "karanas": [
+                    {
+                        "name": 38,
+                        "transit": "2026-08-31T14:49:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 39,
+                        "transit": "2026-09-01T02:12:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 40,
+                        "transit": "2026-09-01T13:30:00Z",
+                        "yoga": null
+                    }
+                ],
+                "tithis": [
+                    {
+                        "name": 19,
+                        "transit": "2026-08-31T03:21:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 20,
+                        "transit": "2026-09-01T02:12:00Z",
+                        "yoga": null
+                    }
+                ],
+                "paadas": [
+                    {
+                        "name": 108,
+                        "transit": "2026-08-31T15:57:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 1,
+                        "transit": "2026-08-31T21:54:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 2,
+                        "transit": "2026-09-01T03:45:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 3,
+                        "transit": "2026-09-01T09:35:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 4,
+                        "transit": "2026-09-01T15:24:00Z",
+                        "yoga": null
+                    }
+                ],
+                "rasis": [
+                    {
+                        "name": 12,
+                        "transit": "2026-08-29T16:07:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 1,
+                        "transit": "2026-08-31T21:54:00Z",
+                        "yoga": null
+                    }
+                ],
+                "lagnas": [],
+                "rahuKalam": null,
+                "guliKalam": null,
+                "yamaGandam": null,
+                "marriage": [],
+                "good": [],
+                "bad": [],
+                "planets": {
+                    "lng": [
+                        221.15977,
+                        134.62308,
+                        4.8984265,
+                        79.33321,
+                        138.97862,
+                        109.524414,
+                        179.15532,
+                        349.43326,
+                        305.0575,
+                        125.0575,
+                        339.42734,
+                        41.425907,
+                        279.2748
+                    ],
+                    "lat": [
+                        0,
+                        0.0001808,
+                        4.53774,
+                        0.5384632,
+                        1.5592879,
+                        0.5296328,
+                        -3.4229345,
+                        -2.6522584,
+                        0,
+                        0,
+                        -1.4126021,
+                        -0.1541742,
+                        -4.2997875
+                    ],
+                    "dec": [
+                        0,
+                        8.249712,
+                        15.401321,
+                        23.28068,
+                        8.037629,
+                        17.202467,
+                        -12.260525,
+                        2.9456,
+                        -11.7200985,
+                        0,
+                        0.1570732,
+                        21.093271,
+                        -23.546543
+                    ],
+                    "speed": [
+                        0,
+                        0.9672527,
+                        13.706263,
+                        0.63388,
+                        1.8782268,
+                        0.2098518,
+                        0.794496,
+                        -0.0566149,
+                        -0.052992,
+                        0,
+                        -0.0245127,
+                        0.0080848,
+                        -0.0181344
+                    ]
+                },
+                "tags": [
+                    "KrishnaPaksha"
+                ]
+            },
+            {
+                "year": 2026,
+                "month": 9,
+                "day": 2,
+                "zone": "Asia/Kolkata",
+                "geo": null,
+                "weekday": 3,
+                "sunRiseSet": null,
+                "moonRiseSet": null,
+                "stars": [
+                    {
+                        "name": 1,
+                        "transit": "2026-08-31T21:54:00Z",
+                        "yoga": {
+                            "type": "StarWeekdayYoga",
+                            "yogaStarWeekday": {
+                                "name": "Mrityu",
+                                "yoga": "Mrityu",
+                                "nature": "Malefic",
+                                "desc": ""
+                            }
+                        }
+                    },
+                    {
+                        "name": 2,
+                        "transit": "2026-09-01T21:12:00Z",
+                        "yoga": {
+                            "type": "StarWeekdayYoga",
+                            "yogaStarWeekday": {
+                                "name": "Kaana",
+                                "yoga": "Kaana",
+                                "nature": "Malefic",
+                                "desc": ""
+                            }
+                        }
+                    }
+                ],
+                "yogas": [
+                    {
+                        "name": 12,
+                        "transit": "2026-09-01T18:08:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 13,
+                        "transit": "2026-09-02T15:42:00Z",
+                        "yoga": null
+                    }
+                ],
+                "karanas": [
+                    {
+                        "name": 40,
+                        "transit": "2026-09-01T13:30:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 41,
+                        "transit": "2026-09-02T00:43:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 42,
+                        "transit": "2026-09-02T11:51:00Z",
+                        "yoga": null
+                    }
+                ],
+                "tithis": [
+                    {
+                        "name": 20,
+                        "transit": "2026-09-01T02:12:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 21,
+                        "transit": "2026-09-02T00:43:00Z",
+                        "yoga": null
+                    }
+                ],
+                "paadas": [
+                    {
+                        "name": 4,
+                        "transit": "2026-09-01T15:24:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 5,
+                        "transit": "2026-09-01T21:12:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 6,
+                        "transit": "2026-09-02T02:58:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 7,
+                        "transit": "2026-09-02T08:44:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 8,
+                        "transit": "2026-09-02T14:29:00Z",
+                        "yoga": null
+                    }
+                ],
+                "rasis": [
+                    {
+                        "name": 1,
+                        "transit": "2026-08-31T21:54:00Z",
+                        "yoga": null
+                    }
+                ],
+                "lagnas": [],
+                "rahuKalam": null,
+                "guliKalam": null,
+                "yamaGandam": null,
+                "marriage": [],
+                "good": [],
+                "bad": [],
+                "planets": {
+                    "lng": [
+                        222.05286,
+                        135.59059,
+                        18.698551,
+                        79.96637,
+                        140.84691,
+                        109.733925,
+                        179.94331,
+                        349.37604,
+                        305.00452,
+                        125.00451,
+                        339.40268,
+                        41.43357,
+                        279.25684
+                    ],
+                    "lat": [
+                        0,
+                        0.000195,
+                        5.0457935,
+                        0.553561,
+                        1.4955962,
+                        0.5316036,
+                        -3.5506825,
+                        -2.655455,
+                        0,
+                        0,
+                        -1.4130554,
+                        -0.1541549,
+                        -4.299929
+                    ],
+                    "dec": [
+                        0,
+                        7.8860693,
+                        20.519571,
+                        23.229948,
+                        7.257951,
+                        17.143915,
+                        -12.6722555,
+                        2.9205425,
+                        -11.738585,
+                        0,
+                        0.1468955,
+                        21.094643,
+                        -23.550966
+                    ],
+                    "speed": [
+                        0,
+                        0.9677781,
+                        13.889796,
+                        0.6324336,
+                        1.858294,
+                        0.2091666,
+                        0.7814063,
+                        -0.0578371,
+                        -0.052992,
+                        0,
+                        -0.0247642,
+                        0.0072425,
+                        -0.0178463
+                    ]
+                },
+                "tags": [
+                    "KrishnaPaksha"
+                ]
+            },
+            {
+                "year": 2026,
+                "month": 9,
+                "day": 3,
+                "zone": "Asia/Kolkata",
+                "geo": null,
+                "weekday": 4,
+                "sunRiseSet": null,
+                "moonRiseSet": null,
+                "stars": [
+                    {
+                        "name": 2,
+                        "transit": "2026-09-01T21:12:00Z",
+                        "yoga": {
+                            "type": "StarWeekdayYoga",
+                            "yogaStarWeekday": {
+                                "name": "Padma",
+                                "yoga": "Padma",
+                                "nature": "Malefic",
+                                "desc": ""
+                            }
+                        }
+                    },
+                    {
+                        "name": 3,
+                        "transit": "2026-09-02T20:13:00Z",
+                        "yoga": {
+                            "type": "StarWeekdayYoga",
+                            "yogaStarWeekday": {
+                                "name": "Lumba",
+                                "yoga": "Lumba",
+                                "nature": "Malefic",
+                                "desc": ""
+                            }
+                        }
+                    }
+                ],
+                "yogas": [
+                    {
+                        "name": 13,
+                        "transit": "2026-09-02T15:42:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 14,
+                        "transit": "2026-09-03T13:03:00Z",
+                        "yoga": null
+                    }
+                ],
+                "karanas": [
+                    {
+                        "name": 42,
+                        "transit": "2026-09-02T11:51:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 43,
+                        "transit": "2026-09-02T22:56:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 44,
+                        "transit": "2026-09-03T09:57:00Z",
+                        "yoga": null
+                    }
+                ],
+                "tithis": [
+                    {
+                        "name": 21,
+                        "transit": "2026-09-02T00:43:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 22,
+                        "transit": "2026-09-02T22:56:00Z",
+                        "yoga": null
+                    }
+                ],
+                "paadas": [
+                    {
+                        "name": 8,
+                        "transit": "2026-09-02T14:29:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 9,
+                        "transit": "2026-09-02T20:12:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 10,
+                        "transit": "2026-09-03T01:55:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 11,
+                        "transit": "2026-09-03T07:37:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 12,
+                        "transit": "2026-09-03T13:18:00Z",
+                        "yoga": null
+                    }
+                ],
+                "rasis": [
+                    {
+                        "name": 1,
+                        "transit": "2026-08-31T21:54:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 2,
+                        "transit": "2026-09-03T01:56:00Z",
+                        "yoga": null
+                    }
+                ],
+                "lagnas": [],
+                "rahuKalam": null,
+                "guliKalam": null,
+                "yamaGandam": null,
+                "marriage": [],
+                "good": [],
+                "bad": [],
+                "planets": {
+                    "lng": [
+                        222.94536,
+                        136.55864,
+                        32.669224,
+                        80.598076,
+                        142.69514,
+                        109.94274,
+                        180.71797,
+                        349.3176,
+                        304.9515,
+                        124.951515,
+                        339.3778,
+                        41.44039,
+                        279.23914
+                    ],
+                    "lat": [
+                        0,
+                        0.0002006,
+                        5.2640395,
+                        0.568712,
+                        1.4250633,
+                        0.5335924,
+                        -3.6791282,
+                        -2.658583,
+                        0,
+                        0,
+                        -1.413496,
+                        -0.1541359,
+                        -4.3000417
+                    ],
+                    "dec": [
+                        0,
+                        7.5202746,
+                        24.57894,
+                        23.176512,
+                        6.474805,
+                        17.085373,
+                        -13.078424,
+                        2.8950758,
+                        -11.757065,
+                        0,
+                        0.136631,
+                        21.095865,
+                        -23.55529
+                    ],
+                    "speed": [
+                        0,
+                        0.9683187,
+                        14.046821,
+                        0.6309705,
+                        1.8381664,
+                        0.2084598,
+                        0.7678432,
+                        -0.059034,
+                        -0.052992,
+                        0,
+                        -0.025007,
+                        0.0063974,
+                        -0.0175513
+                    ]
+                },
+                "tags": []
+            },
+            {
+                "year": 2026,
+                "month": 9,
+                "day": 4,
+                "zone": "Asia/Kolkata",
+                "geo": null,
+                "weekday": 5,
+                "sunRiseSet": null,
+                "moonRiseSet": null,
+                "stars": [
+                    {
+                        "name": 3,
+                        "transit": "2026-09-02T20:13:00Z",
+                        "yoga": {
+                            "type": "StarWeekdayYoga",
+                            "yogaStarWeekday": {
+                                "name": "Chhatra",
+                                "yoga": "Chhatra",
+                                "nature": "Benefic",
+                                "desc": ""
+                            }
+                        }
+                    },
+                    {
+                        "name": 4,
+                        "transit": "2026-09-03T18:59:00Z",
+                        "yoga": {
+                            "type": "StarWeekdayYoga",
+                            "yogaStarWeekday": {
+                                "name": "Mitra",
+                                "yoga": "Mitra",
+                                "nature": "Benefic",
+                                "desc": ""
+                            }
+                        }
+                    },
+                    {
+                        "name": 5,
+                        "transit": "2026-09-04T17:34:00Z",
+                        "yoga": {
+                            "type": "StarWeekdayYoga",
+                            "yogaStarWeekday": {
+                                "name": "Manas",
+                                "yoga": "Manas",
+                                "nature": "Benefic",
+                                "desc": ""
+                            }
+                        }
+                    }
+                ],
+                "yogas": [
+                    {
+                        "name": 14,
+                        "transit": "2026-09-03T13:03:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 15,
+                        "transit": "2026-09-04T10:14:00Z",
+                        "yoga": null
+                    }
+                ],
+                "karanas": [
+                    {
+                        "name": 44,
+                        "transit": "2026-09-03T09:57:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 45,
+                        "transit": "2026-09-03T20:55:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 46,
+                        "transit": "2026-09-04T07:51:00Z",
+                        "yoga": null
+                    }
+                ],
+                "tithis": [
+                    {
+                        "name": 22,
+                        "transit": "2026-09-02T22:56:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 23,
+                        "transit": "2026-09-03T20:55:00Z",
+                        "yoga": null
+                    }
+                ],
+                "paadas": [
+                    {
+                        "name": 12,
+                        "transit": "2026-09-03T13:18:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 13,
+                        "transit": "2026-09-03T18:59:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 14,
+                        "transit": "2026-09-04T00:38:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 15,
+                        "transit": "2026-09-04T06:17:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 16,
+                        "transit": "2026-09-04T11:56:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 17,
+                        "transit": "2026-09-04T17:33:00Z",
+                        "yoga": null
+                    }
+                ],
+                "rasis": [
+                    {
+                        "name": 2,
+                        "transit": "2026-09-03T01:56:00Z",
+                        "yoga": null
+                    }
+                ],
+                "lagnas": [],
+                "rahuKalam": null,
+                "guliKalam": null,
+                "yamaGandam": null,
+                "marriage": [],
+                "good": [],
+                "bad": [],
+                "planets": {
+                    "lng": [
+                        223.83733,
+                        137.52724,
+                        46.782143,
+                        81.2283,
+                        144.52321,
+                        110.15083,
+                        181.47884,
+                        349.25797,
+                        304.89853,
+                        124.89853,
+                        339.3527,
+                        41.446365,
+                        279.22174
+                    ],
+                    "lat": [
+                        0,
+                        0.0001969,
+                        5.1697917,
+                        0.5839169,
+                        1.3482088,
+                        0.5355995,
+                        -3.8082068,
+                        -2.6616404,
+                        0,
+                        0,
+                        -1.4139239,
+                        -0.1541171,
+                        -4.3001246
+                    ],
+                    "dec": [
+                        0,
+                        7.152414,
+                        27.208128,
+                        23.120407,
+                        5.68952,
+                        17.026846,
+                        -13.478821,
+                        2.8692114,
+                        -11.775535,
+                        0,
+                        0.1262834,
+                        21.096941,
+                        -23.559513
+                    ],
+                    "speed": [
+                        0,
+                        0.9688705,
+                        14.173584,
+                        0.629488,
+                        1.8179682,
+                        0.2077303,
+                        0.7537833,
+                        -0.0602047,
+                        -0.052992,
+                        0,
+                        -0.0252411,
+                        0.0055497,
+                        -0.0172495
+                    ]
+                },
+                "tags": []
+            },
+            {
+                "year": 2026,
+                "month": 9,
+                "day": 5,
+                "zone": "Asia/Kolkata",
+                "geo": null,
+                "weekday": 6,
+                "sunRiseSet": null,
+                "moonRiseSet": null,
+                "stars": [
+                    {
+                        "name": 5,
+                        "transit": "2026-09-04T17:34:00Z",
+                        "yoga": {
+                            "type": "StarWeekdayYoga",
+                            "yogaStarWeekday": {
+                                "name": "Vajra",
+                                "yoga": "Vajra",
+                                "nature": "Malefic",
+                                "desc": ""
+                            }
+                        }
+                    },
+                    {
+                        "name": 6,
+                        "transit": "2026-09-05T16:01:00Z",
+                        "yoga": {
+                            "type": "StarWeekdayYoga",
+                            "yogaStarWeekday": {
+                                "name": "Mudgara",
+                                "yoga": "Mudgara",
+                                "nature": "Malefic",
+                                "desc": ""
+                            }
+                        }
+                    }
+                ],
+                "yogas": [
+                    {
+                        "name": 15,
+                        "transit": "2026-09-04T10:14:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 16,
+                        "transit": "2026-09-05T07:17:00Z",
+                        "yoga": null
+                    }
+                ],
+                "karanas": [
+                    {
+                        "name": 46,
+                        "transit": "2026-09-04T07:51:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 47,
+                        "transit": "2026-09-04T18:44:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 48,
+                        "transit": "2026-09-05T05:34:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 49,
+                        "transit": "2026-09-05T16:24:00Z",
+                        "yoga": null
+                    }
+                ],
+                "tithis": [
+                    {
+                        "name": 23,
+                        "transit": "2026-09-03T20:55:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 24,
+                        "transit": "2026-09-04T18:44:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 25,
+                        "transit": "2026-09-05T16:24:00Z",
+                        "yoga": null
+                    }
+                ],
+                "paadas": [
+                    {
+                        "name": 17,
+                        "transit": "2026-09-04T17:33:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 18,
+                        "transit": "2026-09-04T23:11:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 19,
+                        "transit": "2026-09-05T04:47:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 20,
+                        "transit": "2026-09-05T10:24:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 21,
+                        "transit": "2026-09-05T16:00:00Z",
+                        "yoga": null
+                    }
+                ],
+                "rasis": [
+                    {
+                        "name": 2,
+                        "transit": "2026-09-03T01:56:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 3,
+                        "transit": "2026-09-05T04:48:00Z",
+                        "yoga": null
+                    }
+                ],
+                "lagnas": [],
+                "rahuKalam": null,
+                "guliKalam": null,
+                "yamaGandam": null,
+                "marriage": [],
+                "good": [],
+                "bad": [],
+                "planets": {
+                    "lng": [
+                        224.72885,
+                        138.49638,
+                        61.00459,
+                        81.85704,
+                        146.33109,
+                        110.35819,
+                        182.22537,
+                        349.1972,
+                        304.84552,
+                        124.845535,
+                        339.32733,
+                        41.45149,
+                        279.20465
+                    ],
+                    "lat": [
+                        0,
+                        0.0001841,
+                        4.7605705,
+                        0.5991765,
+                        1.265526,
+                        0.537625,
+                        -3.9378488,
+                        -2.6646256,
+                        0,
+                        0,
+                        -1.4143388,
+                        -0.1540985,
+                        -4.3001795
+                    ],
+                    "dec": [
+                        0,
+                        6.782575,
+                        28.107336,
+                        23.061668,
+                        4.903302,
+                        16.968348,
+                        -13.873229,
+                        2.8429608,
+                        -11.793996,
+                        0,
+                        0.1158563,
+                        21.097864,
+                        -23.563633
+                    ],
+                    "speed": [
+                        0,
+                        0.9694286,
+                        14.264862,
+                        0.6279834,
+                        1.7977983,
+                        0.2069772,
+                        0.7392004,
+                        -0.0613479,
+                        -0.052992,
+                        0,
+                        -0.025466,
+                        0.0046996,
+                        -0.0169407
+                    ]
+                },
+                "tags": [
+                    "KrishnaPaksha"
+                ]
+            },
+            {
+                "year": 2026,
+                "month": 9,
+                "day": 6,
+                "zone": "Asia/Kolkata",
+                "geo": null,
+                "weekday": 0,
+                "sunRiseSet": null,
+                "moonRiseSet": null,
+                "stars": [
+                    {
+                        "name": 6,
+                        "transit": "2026-09-05T16:01:00Z",
+                        "yoga": {
+                            "type": "StarWeekdayYoga",
+                            "yogaStarWeekday": {
+                                "name": "Dhwansha",
+                                "yoga": "Dhwansha",
+                                "nature": "Malefic",
+                                "desc": ""
+                            }
+                        }
+                    },
+                    {
+                        "name": 7,
+                        "transit": "2026-09-06T14:22:00Z",
+                        "yoga": {
+                            "type": "StarWeekdayYoga",
+                            "yogaStarWeekday": {
+                                "name": "Ketu",
+                                "yoga": "Ketu",
+                                "nature": "Benefic",
+                                "desc": ""
+                            }
+                        }
+                    }
+                ],
+                "yogas": [
+                    {
+                        "name": 16,
+                        "transit": "2026-09-05T07:17:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 17,
+                        "transit": "2026-09-06T04:15:00Z",
+                        "yoga": null
+                    }
+                ],
+                "karanas": [
+                    {
+                        "name": 49,
+                        "transit": "2026-09-05T16:24:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 50,
+                        "transit": "2026-09-06T03:12:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 51,
+                        "transit": "2026-09-06T13:59:00Z",
+                        "yoga": null
+                    }
+                ],
+                "tithis": [
+                    {
+                        "name": 25,
+                        "transit": "2026-09-05T16:24:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 26,
+                        "transit": "2026-09-06T13:59:00Z",
+                        "yoga": null
+                    }
+                ],
+                "paadas": [
+                    {
+                        "name": 21,
+                        "transit": "2026-09-05T16:00:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 22,
+                        "transit": "2026-09-05T21:36:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 23,
+                        "transit": "2026-09-06T03:11:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 24,
+                        "transit": "2026-09-06T08:46:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 25,
+                        "transit": "2026-09-06T14:22:00Z",
+                        "yoga": null
+                    }
+                ],
+                "rasis": [
+                    {
+                        "name": 3,
+                        "transit": "2026-09-05T04:48:00Z",
+                        "yoga": null
+                    }
+                ],
+                "lagnas": [],
+                "rahuKalam": null,
+                "guliKalam": null,
+                "yamaGandam": null,
+                "marriage": [],
+                "good": [],
+                "bad": [],
+                "planets": {
+                    "lng": [
+                        225.62,
+                        139.4661,
+                        75.297676,
+                        82.48426,
+                        148.11884,
+                        110.56478,
+                        182.95705,
+                        349.13528,
+                        304.79254,
+                        124.79254,
+                        339.30176,
+                        41.45576,
+                        279.18787
+                    ],
+                    "lat": [
+                        0,
+                        0.0001629,
+                        4.056007,
+                        0.6144918,
+                        1.1774821,
+                        0.5396692,
+                        -4.06798,
+                        -2.6675372,
+                        0,
+                        0,
+                        -1.4147407,
+                        -0.1540801,
+                        -4.300206
+                    ],
+                    "dec": [
+                        0,
+                        6.4108496,
+                        27.138926,
+                        23.000334,
+                        4.1172504,
+                        16.909887,
+                        -14.261422,
+                        2.816336,
+                        -11.812448,
+                        0,
+                        0.1053536,
+                        21.098639,
+                        -23.56765
+                    ],
+                    "speed": [
+                        0,
+                        0.9699881,
+                        14.313532,
+                        0.6264547,
+                        1.7777332,
+                        0.2061993,
+                        0.7240645,
+                        -0.0624622,
+                        -0.052992,
+                        0,
+                        -0.0256815,
+                        0.0038473,
+                        -0.0166249
+                    ]
+                },
+                "tags": [
+                    "KrishnaPaksha"
+                ]
+            },
+            {
+                "year": 2026,
+                "month": 9,
+                "day": 7,
+                "zone": "Asia/Kolkata",
+                "geo": null,
+                "weekday": 1,
+                "sunRiseSet": null,
+                "moonRiseSet": null,
+                "stars": [
+                    {
+                        "name": 7,
+                        "transit": "2026-09-06T14:22:00Z",
+                        "yoga": {
+                            "type": "StarWeekdayYoga",
+                            "yogaStarWeekday": {
+                                "name": "Dhumra",
+                                "yoga": "Dhumra",
+                                "nature": "Malefic",
+                                "desc": ""
+                            }
+                        }
+                    },
+                    {
+                        "name": 8,
+                        "transit": "2026-09-07T12:44:00Z",
+                        "yoga": {
+                            "type": "StarWeekdayYoga",
+                            "yogaStarWeekday": {
+                                "name": "Dhata",
+                                "yoga": "Dhata",
+                                "nature": "Benefic",
+                                "desc": ""
+                            }
+                        }
+                    }
+                ],
+                "yogas": [
+                    {
+                        "name": 17,
+                        "transit": "2026-09-06T04:15:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 18,
+                        "transit": "2026-09-07T01:11:00Z",
+                        "yoga": null
+                    }
+                ],
+                "karanas": [
+                    {
+                        "name": 51,
+                        "transit": "2026-09-06T13:59:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 52,
+                        "transit": "2026-09-07T00:47:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 53,
+                        "transit": "2026-09-07T11:34:00Z",
+                        "yoga": null
+                    }
+                ],
+                "tithis": [
+                    {
+                        "name": 26,
+                        "transit": "2026-09-06T13:59:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 27,
+                        "transit": "2026-09-07T11:34:00Z",
+                        "yoga": null
+                    }
+                ],
+                "paadas": [
+                    {
+                        "name": 25,
+                        "transit": "2026-09-06T14:22:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 26,
+                        "transit": "2026-09-06T19:57:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 27,
+                        "transit": "2026-09-07T01:32:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 28,
+                        "transit": "2026-09-07T07:07:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 29,
+                        "transit": "2026-09-07T12:43:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 30,
+                        "transit": "2026-09-07T18:19:00Z",
+                        "yoga": null
+                    }
+                ],
+                "rasis": [
+                    {
+                        "name": 3,
+                        "transit": "2026-09-05T04:48:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 4,
+                        "transit": "2026-09-07T07:08:00Z",
+                        "yoga": null
+                    }
+                ],
+                "lagnas": [],
+                "rahuKalam": null,
+                "guliKalam": null,
+                "yamaGandam": null,
+                "marriage": [],
+                "good": [],
+                "bad": [],
+                "planets": {
+                    "lng": [
+                        226.51082,
+                        140.43636,
+                        89.61463,
+                        83.10994,
+                        149.8866,
+                        110.770584,
+                        183.67331,
+                        349.0723,
+                        304.73956,
+                        124.73955,
+                        339.27597,
+                        41.459183,
+                        279.1714
+                    ],
+                    "lat": [
+                        0,
+                        0.0001343,
+                        3.098183,
+                        0.6298645,
+                        1.0845194,
+                        0.5417325,
+                        -4.198519,
+                        -2.6703732,
+                        0,
+                        0,
+                        -1.4151293,
+                        -0.1540617,
+                        -4.300205
+                    ],
+                    "dec": [
+                        0,
+                        6.0373297,
+                        24.382812,
+                        22.936441,
+                        3.3323655,
+                        16.851477,
+                        -14.643165,
+                        2.7893498,
+                        -11.83089,
+                        0,
+                        0.0947791,
+                        21.099264,
+                        -23.571562
+                    ],
+                    "speed": [
+                        0,
+                        0.970544,
+                        14.311161,
+                        0.6249003,
+                        1.7578311,
+                        0.2053957,
+                        0.7083426,
+                        -0.0635461,
+                        -0.052992,
+                        0,
+                        -0.0258873,
+                        0.0029932,
+                        -0.016302
+                    ]
+                },
+                "tags": [
+                    "KrishnaPaksha"
+                ]
+            },
+            {
+                "year": 2026,
+                "month": 9,
+                "day": 8,
+                "zone": "Asia/Kolkata",
+                "geo": null,
+                "weekday": 2,
+                "sunRiseSet": null,
+                "moonRiseSet": null,
+                "stars": [
+                    {
+                        "name": 8,
+                        "transit": "2026-09-07T12:44:00Z",
+                        "yoga": {
+                            "type": "StarWeekdayYoga",
+                            "yogaStarWeekday": {
+                                "name": "Pravardhamama",
+                                "yoga": "Pravardhamama",
+                                "nature": "Benefic",
+                                "desc": ""
+                            }
+                        }
+                    },
+                    {
+                        "name": 9,
+                        "transit": "2026-09-08T11:09:00Z",
+                        "yoga": {
+                            "type": "StarWeekdayYoga",
+                            "yogaStarWeekday": {
+                                "name": "Ananda",
+                                "yoga": "Ananda",
+                                "nature": "Benefic",
+                                "desc": ""
+                            }
+                        }
+                    }
+                ],
+                "yogas": [
+                    {
+                        "name": 18,
+                        "transit": "2026-09-07T01:11:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 19,
+                        "transit": "2026-09-07T22:08:00Z",
+                        "yoga": null
+                    }
+                ],
+                "karanas": [
+                    {
+                        "name": 53,
+                        "transit": "2026-09-07T11:34:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 54,
+                        "transit": "2026-09-07T22:23:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 55,
+                        "transit": "2026-09-08T09:13:00Z",
+                        "yoga": null
+                    }
+                ],
+                "tithis": [
+                    {
+                        "name": 27,
+                        "transit": "2026-09-07T11:34:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 28,
+                        "transit": "2026-09-08T09:13:00Z",
+                        "yoga": null
+                    }
+                ],
+                "paadas": [
+                    {
+                        "name": 30,
+                        "transit": "2026-09-07T18:19:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 31,
+                        "transit": "2026-09-07T23:55:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 32,
+                        "transit": "2026-09-08T05:31:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 33,
+                        "transit": "2026-09-08T11:08:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 34,
+                        "transit": "2026-09-08T16:46:00Z",
+                        "yoga": null
+                    }
+                ],
+                "rasis": [
+                    {
+                        "name": 4,
+                        "transit": "2026-09-07T07:08:00Z",
+                        "yoga": null
+                    }
+                ],
+                "lagnas": [],
+                "rahuKalam": null,
+                "guliKalam": null,
+                "yamaGandam": null,
+                "marriage": [],
+                "good": [],
+                "bad": [],
+                "planets": {
+                    "lng": [
+                        227.40141,
+                        141.40718,
+                        103.90027,
+                        83.734055,
+                        151.63455,
+                        110.97556,
+                        184.37354,
+                        349.0082,
+                        304.68655,
+                        124.68656,
+                        339.24997,
+                        41.46175,
+                        279.15524
+                    ],
+                    "lat": [
+                        0,
+                        0.0001002,
+                        1.9496547,
+                        0.6452961,
+                        0.9870563,
+                        0.5438153,
+                        -4.329381,
+                        -2.673132,
+                        0,
+                        0,
+                        -1.4155045,
+                        -0.1540433,
+                        -4.3001766
+                    ],
+                    "dec": [
+                        0,
+                        5.6621118,
+                        20.11377,
+                        22.87003,
+                        2.5495608,
+                        16.793125,
+                        -15.01821,
+                        2.7620156,
+                        -11.849324,
+                        0,
+                        0.084137,
+                        21.09974,
+                        -23.575369
+                    ],
+                    "speed": [
+                        0,
+                        0.9710915,
+                        14.249683,
+                        0.6233198,
+                        1.7381341,
+                        0.2045658,
+                        0.6919986,
+                        -0.064598,
+                        -0.052992,
+                        0,
+                        -0.026083,
+                        0.0021378,
+                        -0.0159722
+                    ]
+                },
+                "tags": [
+                    "KrishnaPaksha"
+                ]
+            },
+            {
+                "year": 2026,
+                "month": 9,
+                "day": 9,
+                "zone": "Asia/Kolkata",
+                "geo": null,
+                "weekday": 3,
+                "sunRiseSet": null,
+                "moonRiseSet": null,
+                "stars": [
+                    {
+                        "name": 9,
+                        "transit": "2026-09-08T11:09:00Z",
+                        "yoga": {
+                            "type": "StarWeekdayYoga",
+                            "yogaStarWeekday": {
+                                "name": "Raksha",
+                                "yoga": "Raksha",
+                                "nature": "Malefic",
+                                "desc": ""
+                            }
+                        }
+                    },
+                    {
+                        "name": 10,
+                        "transit": "2026-09-09T09:44:00Z",
+                        "yoga": {
+                            "type": "StarWeekdayYoga",
+                            "yogaStarWeekday": {
+                                "name": "Chara",
+                                "yoga": "Chara",
+                                "nature": "Benefic",
+                                "desc": ""
+                            }
+                        }
+                    }
+                ],
+                "yogas": [
+                    {
+                        "name": 19,
+                        "transit": "2026-09-07T22:08:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 20,
+                        "transit": "2026-09-08T19:10:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 21,
+                        "transit": "2026-09-09T16:22:00Z",
+                        "yoga": null
+                    }
+                ],
+                "karanas": [
+                    {
+                        "name": 55,
+                        "transit": "2026-09-08T09:13:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 56,
+                        "transit": "2026-09-08T20:05:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 57,
+                        "transit": "2026-09-09T07:01:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 58,
+                        "transit": "2026-09-09T18:00:00Z",
+                        "yoga": null
+                    }
+                ],
+                "tithis": [
+                    {
+                        "name": 28,
+                        "transit": "2026-09-08T09:13:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 29,
+                        "transit": "2026-09-09T07:01:00Z",
+                        "yoga": null
+                    }
+                ],
+                "paadas": [
+                    {
+                        "name": 34,
+                        "transit": "2026-09-08T16:46:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 35,
+                        "transit": "2026-09-08T22:24:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 36,
+                        "transit": "2026-09-09T04:03:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 37,
+                        "transit": "2026-09-09T09:43:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 38,
+                        "transit": "2026-09-09T15:24:00Z",
+                        "yoga": null
+                    }
+                ],
+                "rasis": [
+                    {
+                        "name": 4,
+                        "transit": "2026-09-07T07:08:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 5,
+                        "transit": "2026-09-09T09:44:00Z",
+                        "yoga": null
+                    }
+                ],
+                "lagnas": [],
+                "rahuKalam": null,
+                "guliKalam": null,
+                "yamaGandam": null,
+                "marriage": [],
+                "good": [],
+                "bad": [],
+                "planets": {
+                    "lng": [
+                        228.29184,
+                        142.37854,
+                        118.092514,
+                        84.356575,
+                        153.36293,
+                        111.1797,
+                        185.05708,
+                        348.94308,
+                        304.63358,
+                        124.63357,
+                        339.2238,
+                        41.46346,
+                        279.13943
+                    ],
+                    "lat": [
+                        0,
+                        6.25e-05,
+                        0.6884726,
+                        0.6607888,
+                        0.8854885,
+                        0.5459182,
+                        -4.4604726,
+                        -2.675812,
+                        0,
+                        0,
+                        -1.415866,
+                        -0.1540246,
+                        -4.300121
+                    ],
+                    "dec": [
+                        0,
+                        5.2852936,
+                        14.720335,
+                        22.801138,
+                        1.7696716,
+                        16.734846,
+                        -15.386297,
+                        2.7343476,
+                        -11.867749,
+                        0,
+                        0.0734316,
+                        21.100063,
+                        -23.579067
+                    ],
+                    "speed": [
+                        0,
+                        0.9716271,
+                        14.123834,
+                        0.6217134,
+                        1.7186714,
+                        0.203709,
+                        0.6749947,
+                        -0.0656166,
+                        -0.052992,
+                        0,
+                        -0.0262683,
+                        0.0012816,
+                        -0.0156355
+                    ]
+                },
+                "tags": [
+                    "KrishnaPaksha"
+                ]
+            },
+            {
+                "year": 2026,
+                "month": 9,
+                "day": 10,
+                "zone": "Asia/Kolkata",
+                "geo": null,
+                "weekday": 4,
+                "sunRiseSet": null,
+                "moonRiseSet": null,
+                "stars": [
+                    {
+                        "name": 10,
+                        "transit": "2026-09-09T09:44:00Z",
+                        "yoga": {
+                            "type": "StarWeekdayYoga",
+                            "yogaStarWeekday": {
+                                "name": "Mushala",
+                                "yoga": "Mushala",
+                                "nature": "Malefic",
+                                "desc": ""
+                            }
+                        }
+                    },
+                    {
+                        "name": 11,
+                        "transit": "2026-09-10T08:34:00Z",
+                        "yoga": {
+                            "type": "StarWeekdayYoga",
+                            "yogaStarWeekday": {
+                                "name": "Gada",
+                                "yoga": "Gada",
+                                "nature": "Malefic",
+                                "desc": ""
+                            }
+                        }
+                    }
+                ],
+                "yogas": [
+                    {
+                        "name": 21,
+                        "transit": "2026-09-09T16:22:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 22,
+                        "transit": "2026-09-10T13:47:00Z",
+                        "yoga": null
+                    }
+                ],
+                "karanas": [
+                    {
+                        "name": 58,
+                        "transit": "2026-09-09T18:00:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 59,
+                        "transit": "2026-09-10T05:03:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 60,
+                        "transit": "2026-09-10T16:12:00Z",
+                        "yoga": null
+                    }
+                ],
+                "tithis": [
+                    {
+                        "name": 29,
+                        "transit": "2026-09-09T07:01:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 30,
+                        "transit": "2026-09-10T05:03:00Z",
+                        "yoga": null
+                    }
+                ],
+                "paadas": [
+                    {
+                        "name": 38,
+                        "transit": "2026-09-09T15:24:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 39,
+                        "transit": "2026-09-09T21:06:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 40,
+                        "transit": "2026-09-10T02:49:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 41,
+                        "transit": "2026-09-10T08:33:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 42,
+                        "transit": "2026-09-10T14:19:00Z",
+                        "yoga": null
+                    }
+                ],
+                "rasis": [
+                    {
+                        "name": 5,
+                        "transit": "2026-09-09T09:44:00Z",
+                        "yoga": null
+                    }
+                ],
+                "lagnas": [],
+                "rahuKalam": null,
+                "guliKalam": null,
+                "yamaGandam": null,
+                "marriage": [],
+                "good": [],
+                "bad": [],
+                "planets": {
+                    "lng": [
+                        229.18217,
+                        143.35043,
+                        132.12646,
+                        84.97747,
+                        155.07198,
+                        111.38297,
+                        185.72328,
+                        348.87698,
+                        304.58057,
+                        124.580574,
+                        339.19745,
+                        41.464314,
+                        279.124
+                    ],
+                    "lat": [
+                        0,
+                        2.36e-05,
+                        -0.599726,
+                        0.6763446,
+                        0.7801905,
+                        0.5480418,
+                        -4.5916944,
+                        -2.678411,
+                        0,
+                        0,
+                        -1.4162138,
+                        -0.1540055,
+                        -4.3000383
+                    ],
+                    "dec": [
+                        0,
+                        4.906975,
+                        8.620683,
+                        22.729807,
+                        0.9934645,
+                        16.67665,
+                        -15.747151,
+                        2.70636,
+                        -11.886165,
+                        0,
+                        0.0626671,
+                        21.100239,
+                        -23.582659
+                    ],
+                    "speed": [
+                        0,
+                        0.9721485,
+                        13.933626,
+                        0.6200823,
+                        1.6994612,
+                        0.2028254,
+                        0.6572922,
+                        -0.0666004,
+                        -0.052992,
+                        0,
+                        -0.026443,
+                        0.0004253,
+                        -0.0152921
+                    ]
+                },
+                "tags": [
+                    "KrishnaPaksha",
+                    "Amavasya"
+                ]
+            },
+            {
+                "year": 2026,
+                "month": 9,
+                "day": 11,
+                "zone": "Asia/Kolkata",
+                "geo": null,
+                "weekday": 5,
+                "sunRiseSet": null,
+                "moonRiseSet": null,
+                "stars": [
+                    {
+                        "name": 11,
+                        "transit": "2026-09-10T08:34:00Z",
+                        "yoga": {
+                            "type": "StarWeekdayYoga",
+                            "yogaStarWeekday": {
+                                "name": "Siddhi",
+                                "yoga": "Siddhi",
+                                "nature": "Benefic",
+                                "desc": ""
+                            }
+                        }
+                    },
+                    {
+                        "name": 12,
+                        "transit": "2026-09-11T07:46:00Z",
+                        "yoga": {
+                            "type": "StarWeekdayYoga",
+                            "yogaStarWeekday": {
+                                "name": "Subha",
+                                "yoga": "Subha",
+                                "nature": "Benefic",
+                                "desc": ""
+                            }
+                        }
+                    }
+                ],
+                "yogas": [
+                    {
+                        "name": 22,
+                        "transit": "2026-09-10T13:47:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 23,
+                        "transit": "2026-09-11T11:32:00Z",
+                        "yoga": null
+                    }
+                ],
+                "karanas": [
+                    {
+                        "name": 60,
+                        "transit": "2026-09-10T16:12:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 1,
+                        "transit": "2026-09-11T03:27:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 2,
+                        "transit": "2026-09-11T14:48:00Z",
+                        "yoga": null
+                    }
+                ],
+                "tithis": [
+                    {
+                        "name": 30,
+                        "transit": "2026-09-10T05:03:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 1,
+                        "transit": "2026-09-11T03:27:00Z",
+                        "yoga": null
+                    }
+                ],
+                "paadas": [
+                    {
+                        "name": 42,
+                        "transit": "2026-09-10T14:19:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 43,
+                        "transit": "2026-09-10T20:06:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 44,
+                        "transit": "2026-09-11T01:54:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 45,
+                        "transit": "2026-09-11T07:44:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 46,
+                        "transit": "2026-09-11T13:36:00Z",
+                        "yoga": null
+                    }
+                ],
+                "rasis": [
+                    {
+                        "name": 5,
+                        "transit": "2026-09-09T09:44:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 6,
+                        "transit": "2026-09-11T13:38:00Z",
+                        "yoga": null
+                    }
+                ],
+                "lagnas": [],
+                "rahuKalam": null,
+                "guliKalam": null,
+                "yamaGandam": null,
+                "marriage": [],
+                "good": [],
+                "bad": [],
+                "planets": {
+                    "lng": [
+                        230.0725,
+                        144.32283,
+                        145.94064,
+                        85.596725,
+                        156.76193,
+                        111.58535,
+                        186.37141,
+                        348.8099,
+                        304.5276,
+                        124.52758,
+                        339.17093,
+                        41.46431,
+                        279.10886
+                    ],
+                    "lat": [
+                        0,
+                        -1.43e-05,
+                        -1.8312713,
+                        0.6919656,
+                        0.671517,
+                        0.5501864,
+                        -4.7229385,
+                        -2.6809275,
+                        0,
+                        0,
+                        -1.4165473,
+                        -0.1539859,
+                        -4.2999296
+                    ],
+                    "dec": [
+                        0,
+                        4.5272555,
+                        2.2088459,
+                        22.65608,
+                        0.2216451,
+                        16.61855,
+                        -16.100485,
+                        2.6780684,
+                        -11.904572,
+                        0,
+                        0.051848,
+                        21.100264,
+                        -23.58614
+                    ],
+                    "speed": [
+                        0,
+                        0.9726548,
+                        13.686014,
+                        0.6184284,
+                        1.6805123,
+                        0.2019152,
+                        0.6388533,
+                        -0.0675484,
+                        -0.052992,
+                        0,
+                        -0.0266068,
+                        -0.0004307,
+                        -0.0149421
+                    ]
+                },
+                "tags": [
+                    "ShuklaPaksha",
+                    "Amavasya"
+                ]
+            },
+            {
+                "year": 2026,
+                "month": 9,
+                "day": 12,
+                "zone": "Asia/Kolkata",
+                "geo": null,
+                "weekday": 6,
+                "sunRiseSet": null,
+                "moonRiseSet": null,
+                "stars": [
+                    {
+                        "name": 12,
+                        "transit": "2026-09-11T07:46:00Z",
+                        "yoga": {
+                            "type": "StarWeekdayYoga",
+                            "yogaStarWeekday": {
+                                "name": "Utpaata",
+                                "yoga": "Utpaata",
+                                "nature": "Malefic",
+                                "desc": ""
+                            }
+                        }
+                    },
+                    {
+                        "name": 13,
+                        "transit": "2026-09-12T07:25:00Z",
+                        "yoga": {
+                            "type": "StarWeekdayYoga",
+                            "yogaStarWeekday": {
+                                "name": "Mrityu",
+                                "yoga": "Mrityu",
+                                "nature": "Malefic",
+                                "desc": ""
+                            }
+                        }
+                    }
+                ],
+                "yogas": [
+                    {
+                        "name": 23,
+                        "transit": "2026-09-11T11:32:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 24,
+                        "transit": "2026-09-12T09:39:00Z",
+                        "yoga": null
+                    }
+                ],
+                "karanas": [
+                    {
+                        "name": 2,
+                        "transit": "2026-09-11T14:48:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 3,
+                        "transit": "2026-09-12T02:16:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 4,
+                        "transit": "2026-09-12T13:53:00Z",
+                        "yoga": null
+                    }
+                ],
+                "tithis": [
+                    {
+                        "name": 1,
+                        "transit": "2026-09-11T03:27:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 2,
+                        "transit": "2026-09-12T02:16:00Z",
+                        "yoga": null
+                    }
+                ],
+                "paadas": [
+                    {
+                        "name": 46,
+                        "transit": "2026-09-11T13:36:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 47,
+                        "transit": "2026-09-11T19:30:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 48,
+                        "transit": "2026-09-12T01:26:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 49,
+                        "transit": "2026-09-12T07:23:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 50,
+                        "transit": "2026-09-12T13:23:00Z",
+                        "yoga": null
+                    }
+                ],
+                "rasis": [
+                    {
+                        "name": 6,
+                        "transit": "2026-09-11T13:38:00Z",
+                        "yoga": null
+                    }
+                ],
+                "lagnas": [],
+                "rahuKalam": null,
+                "guliKalam": null,
+                "yamaGandam": null,
+                "marriage": [],
+                "good": [],
+                "bad": [],
+                "planets": {
+                    "lng": [
+                        230.96289,
+                        145.29573,
+                        159.48409,
+                        86.214325,
+                        158.43307,
+                        111.7868,
+                        187.00073,
+                        348.7419,
+                        304.47458,
+                        124.474594,
+                        339.14423,
+                        41.46345,
+                        279.0941
+                    ],
+                    "lat": [
+                        0,
+                        -4.91e-05,
+                        -2.9334266,
+                        0.7076538,
+                        0.5598041,
+                        0.5523527,
+                        -4.8540897,
+                        -2.68336,
+                        0,
+                        0,
+                        -1.4168668,
+                        -0.1539656,
+                        -4.2997947
+                    ],
+                    "dec": [
+                        0,
+                        4.1462364,
+                        -4.168153,
+                        22.579994,
+                        -0.5451349,
+                        16.560556,
+                        -16.445995,
+                        2.6494873,
+                        -11.922969,
+                        0,
+                        0.0409788,
+                        21.10014,
+                        -23.58951
+                    ],
+                    "speed": [
+                        0,
+                        0.9731467,
+                        13.395039,
+                        0.6167538,
+                        1.6618264,
+                        0.2009787,
+                        0.6196414,
+                        -0.0684596,
+                        -0.052992,
+                        0,
+                        -0.0267598,
+                        -0.0012856,
+                        -0.0145859
+                    ]
+                },
+                "tags": [
+                    "ShuklaPaksha"
+                ]
+            },
+            {
+                "year": 2026,
+                "month": 9,
+                "day": 13,
+                "zone": "Asia/Kolkata",
+                "geo": null,
+                "weekday": 0,
+                "sunRiseSet": null,
+                "moonRiseSet": null,
+                "stars": [
+                    {
+                        "name": 13,
+                        "transit": "2026-09-12T07:25:00Z",
+                        "yoga": {
+                            "type": "StarWeekdayYoga",
+                            "yogaStarWeekday": {
+                                "name": "Manas",
+                                "yoga": "Manas",
+                                "nature": "Benefic",
+                                "desc": ""
+                            }
+                        }
+                    },
+                    {
+                        "name": 14,
+                        "transit": "2026-09-13T07:37:00Z",
+                        "yoga": {
+                            "type": "StarWeekdayYoga",
+                            "yogaStarWeekday": {
+                                "name": "Padma",
+                                "yoga": "Padma",
+                                "nature": "Malefic",
+                                "desc": ""
+                            }
+                        }
+                    }
+                ],
+                "yogas": [
+                    {
+                        "name": 24,
+                        "transit": "2026-09-12T09:39:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 25,
+                        "transit": "2026-09-13T08:13:00Z",
+                        "yoga": null
+                    }
+                ],
+                "karanas": [
+                    {
+                        "name": 4,
+                        "transit": "2026-09-12T13:53:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 5,
+                        "transit": "2026-09-13T01:38:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 6,
+                        "transit": "2026-09-13T13:33:00Z",
+                        "yoga": null
+                    }
+                ],
+                "tithis": [
+                    {
+                        "name": 2,
+                        "transit": "2026-09-12T02:16:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 3,
+                        "transit": "2026-09-13T01:38:00Z",
+                        "yoga": null
+                    }
+                ],
+                "paadas": [
+                    {
+                        "name": 50,
+                        "transit": "2026-09-12T13:23:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 51,
+                        "transit": "2026-09-12T19:25:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 52,
+                        "transit": "2026-09-13T01:29:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 53,
+                        "transit": "2026-09-13T07:35:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 54,
+                        "transit": "2026-09-13T13:43:00Z",
+                        "yoga": null
+                    }
+                ],
+                "rasis": [
+                    {
+                        "name": 6,
+                        "transit": "2026-09-11T13:38:00Z",
+                        "yoga": null
+                    }
+                ],
+                "lagnas": [],
+                "rahuKalam": null,
+                "guliKalam": null,
+                "yamaGandam": null,
+                "marriage": [],
+                "good": [],
+                "bad": [],
+                "planets": {
+                    "lng": [
+                        231.85341,
+                        146.26912,
+                        172.7229,
+                        86.83023,
+                        160.08566,
+                        111.9873,
+                        187.61043,
+                        348.673,
+                        304.4216,
+                        124.4216,
+                        339.1174,
+                        41.46174,
+                        279.07968
+                    ],
+                    "lat": [
+                        0,
+                        -7.91e-05,
+                        -3.8505528,
+                        0.723411,
+                        0.4453709,
+                        0.5545411,
+                        -4.985024,
+                        -2.6857073,
+                        0,
+                        0,
+                        -1.4171718,
+                        -0.1539444,
+                        -4.299635
+                    ],
+                    "dec": [
+                        0,
+                        3.764017,
+                        -10.213864,
+                        22.501593,
+                        -1.3062712,
+                        16.502682,
+                        -16.783365,
+                        2.6206326,
+                        -11.941358,
+                        0,
+                        0.030064,
+                        21.099867,
+                        -23.59277
+                    ],
+                    "speed": [
+                        0,
+                        0.9736261,
+                        13.0803585,
+                        0.615061,
+                        1.6433983,
+                        0.2000165,
+                        0.5996225,
+                        -0.0693334,
+                        -0.052992,
+                        0,
+                        -0.0269017,
+                        -0.0021391,
+                        -0.0142237
+                    ]
+                },
+                "tags": [
+                    "ShuklaPaksha"
+                ]
+            },
+            {
+                "year": 2026,
+                "month": 9,
+                "day": 14,
+                "zone": "Asia/Kolkata",
+                "geo": null,
+                "weekday": 1,
+                "sunRiseSet": null,
+                "moonRiseSet": null,
+                "stars": [
+                    {
+                        "name": 14,
+                        "transit": "2026-09-13T07:37:00Z",
+                        "yoga": {
+                            "type": "StarWeekdayYoga",
+                            "yogaStarWeekday": {
+                                "name": "Mudgara",
+                                "yoga": "Mudgara",
+                                "nature": "Malefic",
+                                "desc": ""
+                            }
+                        }
+                    },
+                    {
+                        "name": 15,
+                        "transit": "2026-09-14T08:25:00Z",
+                        "yoga": {
+                            "type": "StarWeekdayYoga",
+                            "yogaStarWeekday": {
+                                "name": "Chhatra",
+                                "yoga": "Chhatra",
+                                "nature": "Benefic",
+                                "desc": ""
+                            }
+                        }
+                    }
+                ],
+                "yogas": [
+                    {
+                        "name": 25,
+                        "transit": "2026-09-13T08:13:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 26,
+                        "transit": "2026-09-14T07:16:00Z",
+                        "yoga": null
+                    }
+                ],
+                "karanas": [
+                    {
+                        "name": 6,
+                        "transit": "2026-09-13T13:33:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 7,
+                        "transit": "2026-09-14T01:37:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 8,
+                        "transit": "2026-09-14T13:51:00Z",
+                        "yoga": null
+                    }
+                ],
+                "tithis": [
+                    {
+                        "name": 3,
+                        "transit": "2026-09-13T01:38:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 4,
+                        "transit": "2026-09-14T01:37:00Z",
+                        "yoga": null
+                    }
+                ],
+                "paadas": [
+                    {
+                        "name": 54,
+                        "transit": "2026-09-13T13:43:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 55,
+                        "transit": "2026-09-13T19:54:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 56,
+                        "transit": "2026-09-14T02:07:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 57,
+                        "transit": "2026-09-14T08:23:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 58,
+                        "transit": "2026-09-14T14:41:00Z",
+                        "yoga": null
+                    }
+                ],
+                "rasis": [
+                    {
+                        "name": 6,
+                        "transit": "2026-09-11T13:38:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 7,
+                        "transit": "2026-09-13T19:56:00Z",
+                        "yoga": null
+                    }
+                ],
+                "lagnas": [],
+                "rahuKalam": null,
+                "guliKalam": null,
+                "yamaGandam": null,
+                "marriage": [],
+                "good": [],
+                "bad": [],
+                "planets": {
+                    "lng": [
+                        232.74416,
+                        147.24298,
+                        185.64458,
+                        87.444435,
+                        161.71996,
+                        112.18682,
+                        188.1997,
+                        348.60324,
+                        304.36862,
+                        124.36861,
+                        339.09042,
+                        41.459175,
+                        279.06564
+                    ],
+                    "lat": [
+                        0,
+                        -0.0001028,
+                        -4.5463347,
+                        0.7392389,
+                        0.3285211,
+                        0.5567519,
+                        -5.115607,
+                        -2.6879675,
+                        0,
+                        0,
+                        -1.4174623,
+                        -0.1539223,
+                        -4.29945
+                    ],
+                    "dec": [
+                        0,
+                        3.380697,
+                        -15.676759,
+                        22.420916,
+                        -2.0612001,
+                        16.444939,
+                        -17.112263,
+                        2.59152,
+                        -11.959737,
+                        0,
+                        0.0191081,
+                        21.099445,
+                        -23.595917
+                    ],
+                    "speed": [
+                        0,
+                        0.9740953,
+                        12.764646,
+                        0.6133517,
+                        1.6252171,
+                        0.1990291,
+                        0.5787647,
+                        -0.0701693,
+                        -0.052992,
+                        0,
+                        -0.0270326,
+                        -0.0029905,
+                        -0.0138557
+                    ]
+                },
+                "tags": [
+                    "ShuklaPaksha"
+                ]
+            },
+            {
+                "year": 2026,
+                "month": 9,
+                "day": 15,
+                "zone": "Asia/Kolkata",
+                "geo": null,
+                "weekday": 2,
+                "sunRiseSet": null,
+                "moonRiseSet": null,
+                "stars": [
+                    {
+                        "name": 15,
+                        "transit": "2026-09-14T08:25:00Z",
+                        "yoga": {
+                            "type": "StarWeekdayYoga",
+                            "yogaStarWeekday": {
+                                "name": "Ketu",
+                                "yoga": "Ketu",
+                                "nature": "Benefic",
+                                "desc": ""
+                            }
+                        }
+                    },
+                    {
+                        "name": 16,
+                        "transit": "2026-09-15T09:51:00Z",
+                        "yoga": {
+                            "type": "StarWeekdayYoga",
+                            "yogaStarWeekday": {
+                                "name": "Srivatsa",
+                                "yoga": "Srivatsa",
+                                "nature": "Benefic",
+                                "desc": ""
+                            }
+                        }
+                    }
+                ],
+                "yogas": [
+                    {
+                        "name": 26,
+                        "transit": "2026-09-14T07:16:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 27,
+                        "transit": "2026-09-15T06:50:00Z",
+                        "yoga": null
+                    }
+                ],
+                "karanas": [
+                    {
+                        "name": 8,
+                        "transit": "2026-09-14T13:51:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 9,
+                        "transit": "2026-09-15T02:14:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 10,
+                        "transit": "2026-09-15T14:47:00Z",
+                        "yoga": null
+                    }
+                ],
+                "tithis": [
+                    {
+                        "name": 4,
+                        "transit": "2026-09-14T01:37:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 5,
+                        "transit": "2026-09-15T02:14:00Z",
+                        "yoga": null
+                    }
+                ],
+                "paadas": [
+                    {
+                        "name": 58,
+                        "transit": "2026-09-14T14:41:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 59,
+                        "transit": "2026-09-14T21:01:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 60,
+                        "transit": "2026-09-15T03:24:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 61,
+                        "transit": "2026-09-15T09:48:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 62,
+                        "transit": "2026-09-15T16:16:00Z",
+                        "yoga": null
+                    }
+                ],
+                "rasis": [
+                    {
+                        "name": 7,
+                        "transit": "2026-09-13T19:56:00Z",
+                        "yoga": null
+                    }
+                ],
+                "lagnas": [],
+                "rahuKalam": null,
+                "guliKalam": null,
+                "yamaGandam": null,
+                "marriage": [],
+                "good": [],
+                "bad": [],
+                "planets": {
+                    "lng": [
+                        233.6352,
+                        148.21732,
+                        198.25957,
+                        88.05693,
+                        163.33617,
+                        112.385345,
+                        188.76767,
+                        348.53268,
+                        304.3156,
+                        124.31561,
+                        339.06332,
+                        41.455757,
+                        279.05197
+                    ],
+                    "lat": [
+                        0,
+                        -0.0001193,
+                        -5.002392,
+                        0.755139,
+                        0.2095441,
+                        0.5589854,
+                        -5.2456946,
+                        -2.6901395,
+                        0,
+                        0,
+                        -1.4177384,
+                        -0.1538991,
+                        -4.2992406
+                    ],
+                    "dec": [
+                        0,
+                        2.9963737,
+                        -20.342108,
+                        22.338007,
+                        -2.8093936,
+                        16.387335,
+                        -17.43234,
+                        2.5621653,
+                        -11.978107,
+                        0,
+                        0.0081154,
+                        21.098875,
+                        -23.598951
+                    ],
+                    "speed": [
+                        0,
+                        0.9745572,
+                        12.4706745,
+                        0.6116277,
+                        1.6072662,
+                        0.1980173,
+                        0.5570383,
+                        -0.070967,
+                        -0.052992,
+                        0,
+                        -0.0271526,
+                        -0.0038397,
+                        -0.0134823
+                    ]
+                },
+                "tags": [
+                    "ShuklaPaksha"
+                ]
+            },
+            {
+                "year": 2026,
+                "month": 9,
+                "day": 16,
+                "zone": "Asia/Kolkata",
+                "geo": null,
+                "weekday": 3,
+                "sunRiseSet": null,
+                "moonRiseSet": null,
+                "stars": [
+                    {
+                        "name": 16,
+                        "transit": "2026-09-15T09:51:00Z",
+                        "yoga": {
+                            "type": "StarWeekdayYoga",
+                            "yogaStarWeekday": {
+                                "name": "Dhata",
+                                "yoga": "Dhata",
+                                "nature": "Benefic",
+                                "desc": ""
+                            }
+                        }
+                    },
+                    {
+                        "name": 17,
+                        "transit": "2026-09-16T11:52:00Z",
+                        "yoga": {
+                            "type": "StarWeekdayYoga",
+                            "yogaStarWeekday": {
+                                "name": "Saumya",
+                                "yoga": "Saumya",
+                                "nature": "Benefic",
+                                "desc": ""
+                            }
+                        }
+                    }
+                ],
+                "yogas": [
+                    {
+                        "name": 27,
+                        "transit": "2026-09-15T06:50:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 1,
+                        "transit": "2026-09-16T06:52:00Z",
+                        "yoga": null
+                    }
+                ],
+                "karanas": [
+                    {
+                        "name": 10,
+                        "transit": "2026-09-15T14:47:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 11,
+                        "transit": "2026-09-16T03:29:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 12,
+                        "transit": "2026-09-16T16:20:00Z",
+                        "yoga": null
+                    }
+                ],
+                "tithis": [
+                    {
+                        "name": 5,
+                        "transit": "2026-09-15T02:14:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 6,
+                        "transit": "2026-09-16T03:29:00Z",
+                        "yoga": null
+                    }
+                ],
+                "paadas": [
+                    {
+                        "name": 62,
+                        "transit": "2026-09-15T16:16:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 63,
+                        "transit": "2026-09-15T22:45:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 64,
+                        "transit": "2026-09-16T05:16:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 65,
+                        "transit": "2026-09-16T11:50:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 66,
+                        "transit": "2026-09-16T18:25:00Z",
+                        "yoga": null
+                    }
+                ],
+                "rasis": [
+                    {
+                        "name": 7,
+                        "transit": "2026-09-13T19:56:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 8,
+                        "transit": "2026-09-16T05:19:00Z",
+                        "yoga": null
+                    }
+                ],
+                "lagnas": [],
+                "rahuKalam": null,
+                "guliKalam": null,
+                "yamaGandam": null,
+                "marriage": [],
+                "good": [],
+                "bad": [],
+                "planets": {
+                    "lng": [
+                        234.52661,
+                        149.1921,
+                        210.60011,
+                        88.66769,
+                        164.93454,
+                        112.58285,
+                        189.31348,
+                        348.46133,
+                        304.26263,
+                        124.26262,
+                        339.03613,
+                        41.451496,
+                        279.0387
+                    ],
+                    "lat": [
+                        0,
+                        -0.0001281,
+                        -5.2146277,
+                        0.7711126,
+                        0.0887168,
+                        0.5612419,
+                        -5.3751307,
+                        -2.692222,
+                        0,
+                        0,
+                        -1.4179997,
+                        -0.1538747,
+                        -4.299008
+                    ],
+                    "dec": [
+                        0,
+                        2.6111436,
+                        -24.026606,
+                        22.252903,
+                        -3.5503538,
+                        16.329885,
+                        -17.743237,
+                        2.532584,
+                        -11.996469,
+                        0,
+                        -0.0029094,
+                        21.098156,
+                        -23.601873
+                    ],
+                    "speed": [
+                        0,
+                        0.9750144,
+                        12.218911,
+                        0.6098902,
+                        1.5895241,
+                        0.1969813,
+                        0.5344151,
+                        -0.0717261,
+                        -0.052992,
+                        0,
+                        -0.0272616,
+                        -0.0046861,
+                        -0.0131037
+                    ]
+                },
+                "tags": [
+                    "ShuklaPaksha"
+                ]
+            },
+            {
+                "year": 2026,
+                "month": 9,
+                "day": 17,
+                "zone": "Asia/Kolkata",
+                "geo": null,
+                "weekday": 4,
+                "sunRiseSet": null,
+                "moonRiseSet": null,
+                "stars": [
+                    {
+                        "name": 17,
+                        "transit": "2026-09-16T11:52:00Z",
+                        "yoga": {
+                            "type": "StarWeekdayYoga",
+                            "yogaStarWeekday": {
+                                "name": "Ananda",
+                                "yoga": "Ananda",
+                                "nature": "Benefic",
+                                "desc": ""
+                            }
+                        }
+                    },
+                    {
+                        "name": 18,
+                        "transit": "2026-09-17T14:23:00Z",
+                        "yoga": {
+                            "type": "StarWeekdayYoga",
+                            "yogaStarWeekday": {
+                                "name": "Kaaldanda",
+                                "yoga": "Kaaldanda",
+                                "nature": "Malefic",
+                                "desc": ""
+                            }
+                        }
+                    }
+                ],
+                "yogas": [
+                    {
+                        "name": 1,
+                        "transit": "2026-09-16T06:52:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 2,
+                        "transit": "2026-09-17T07:19:00Z",
+                        "yoga": null
+                    }
+                ],
+                "karanas": [
+                    {
+                        "name": 12,
+                        "transit": "2026-09-16T16:20:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 13,
+                        "transit": "2026-09-17T05:18:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 14,
+                        "transit": "2026-09-17T18:22:00Z",
+                        "yoga": null
+                    }
+                ],
+                "tithis": [
+                    {
+                        "name": 6,
+                        "transit": "2026-09-16T03:29:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 7,
+                        "transit": "2026-09-17T05:18:00Z",
+                        "yoga": null
+                    }
+                ],
+                "paadas": [
+                    {
+                        "name": 66,
+                        "transit": "2026-09-16T18:25:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 67,
+                        "transit": "2026-09-17T01:02:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 68,
+                        "transit": "2026-09-17T07:41:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 69,
+                        "transit": "2026-09-17T14:21:00Z",
+                        "yoga": null
+                    }
+                ],
+                "rasis": [
+                    {
+                        "name": 8,
+                        "transit": "2026-09-16T05:19:00Z",
+                        "yoga": null
+                    }
+                ],
+                "lagnas": [],
+                "rahuKalam": null,
+                "guliKalam": null,
+                "yamaGandam": null,
+                "marriage": [],
+                "good": [],
+                "bad": [],
+                "planets": {
+                    "lng": [
+                        235.4185,
+                        150.16734,
+                        222.7171,
+                        89.2767,
+                        166.51527,
+                        112.7793,
+                        189.8362,
+                        348.38925,
+                        304.20963,
+                        124.20963,
+                        339.00882,
+                        41.44639,
+                        279.0258
+                    ],
+                    "lat": [
+                        0,
+                        -0.0001289,
+                        -5.188921,
+                        0.7871607,
+                        -0.033695,
+                        0.5635215,
+                        -5.5037475,
+                        -2.6942143,
+                        0,
+                        0,
+                        -1.4182463,
+                        -0.1538492,
+                        -4.2987514
+                    ],
+                    "dec": [
+                        0,
+                        2.2251022,
+                        -26.579613,
+                        22.165646,
+                        -4.2836075,
+                        16.272598,
+                        -18.044573,
+                        2.5027916,
+                        -12.014821,
+                        0,
+                        -0.0139622,
+                        21.097292,
+                        -23.60468
+                    ],
+                    "speed": [
+                        0,
+                        0.9754695,
+                        12.025969,
+                        0.6081399,
+                        1.5719644,
+                        0.1959216,
+                        0.5108686,
+                        -0.0724466,
+                        -0.052992,
+                        0,
+                        -0.0273598,
+                        -0.0055296,
+                        -0.0127201
+                    ]
+                },
+                "tags": [
+                    "ShuklaPaksha",
+                    "Shasti"
+                ]
+            },
+            {
+                "year": 2026,
+                "month": 9,
+                "day": 18,
+                "zone": "Asia/Kolkata",
+                "geo": null,
+                "weekday": 5,
+                "sunRiseSet": null,
+                "moonRiseSet": null,
+                "stars": [
+                    {
+                        "name": 18,
+                        "transit": "2026-09-17T14:23:00Z",
+                        "yoga": {
+                            "type": "StarWeekdayYoga",
+                            "yogaStarWeekday": {
+                                "name": "Chara",
+                                "yoga": "Chara",
+                                "nature": "Benefic",
+                                "desc": ""
+                            }
+                        }
+                    },
+                    {
+                        "name": 19,
+                        "transit": "2026-09-18T17:14:00Z",
+                        "yoga": {
+                            "type": "StarWeekdayYoga",
+                            "yogaStarWeekday": {
+                                "name": "Susthira",
+                                "yoga": "Susthira",
+                                "nature": "Benefic",
+                                "desc": ""
+                            }
+                        }
+                    }
+                ],
+                "yogas": [
+                    {
+                        "name": 2,
+                        "transit": "2026-09-17T07:19:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 3,
+                        "transit": "2026-09-18T08:04:00Z",
+                        "yoga": null
+                    }
+                ],
+                "karanas": [
+                    {
+                        "name": 14,
+                        "transit": "2026-09-17T18:22:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 15,
+                        "transit": "2026-09-18T07:31:00Z",
+                        "yoga": null
+                    }
+                ],
+                "tithis": [
+                    {
+                        "name": 7,
+                        "transit": "2026-09-17T05:18:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 8,
+                        "transit": "2026-09-18T07:31:00Z",
+                        "yoga": null
+                    }
+                ],
+                "paadas": [
+                    {
+                        "name": 69,
+                        "transit": "2026-09-17T14:21:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 70,
+                        "transit": "2026-09-17T21:02:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 71,
+                        "transit": "2026-09-18T03:44:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 72,
+                        "transit": "2026-09-18T10:28:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 73,
+                        "transit": "2026-09-18T17:12:00Z",
+                        "yoga": null
+                    }
+                ],
+                "rasis": [
+                    {
+                        "name": 8,
+                        "transit": "2026-09-16T05:19:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 9,
+                        "transit": "2026-09-18T17:14:00Z",
+                        "yoga": null
+                    }
+                ],
+                "lagnas": [],
+                "rahuKalam": null,
+                "guliKalam": null,
+                "yamaGandam": null,
+                "marriage": [],
+                "good": [],
+                "bad": [],
+                "planets": {
+                    "lng": [
+                        236.31093,
+                        151.14304,
+                        234.67577,
+                        89.883965,
+                        168.07852,
+                        112.974686,
+                        190.3349,
+                        348.31644,
+                        304.15665,
+                        124.15664,
+                        338.9814,
+                        41.440437,
+                        279.01324
+                    ],
+                    "lat": [
+                        0,
+                        -0.0001218,
+                        -4.9373903,
+                        0.8032843,
+                        -0.1574354,
+                        0.5658245,
+                        -5.6313634,
+                        -2.6961153,
+                        0,
+                        0,
+                        -1.4184781,
+                        -0.1538225,
+                        -4.298472
+                    ],
+                    "dec": [
+                        0,
+                        1.8383439,
+                        -27.8921,
+                        22.076275,
+                        -5.008702,
+                        16.215485,
+                        -18.335955,
+                        2.4728045,
+                        -12.033164,
+                        0,
+                        -0.0250385,
+                        21.09628,
+                        -23.607372
+                    ],
+                    "speed": [
+                        0,
+                        0.9759247,
+                        11.903935,
+                        0.6063776,
+                        1.5545559,
+                        0.1948386,
+                        0.4863738,
+                        -0.0731282,
+                        -0.052992,
+                        0,
+                        -0.0274472,
+                        -0.0063699,
+                        -0.0123316
+                    ]
+                },
+                "tags": [
+                    "ShuklaPaksha"
+                ]
+            },
+            {
+                "year": 2026,
+                "month": 9,
+                "day": 19,
+                "zone": "Asia/Kolkata",
+                "geo": null,
+                "weekday": 6,
+                "sunRiseSet": null,
+                "moonRiseSet": null,
+                "stars": [
+                    {
+                        "name": 19,
+                        "transit": "2026-09-18T17:14:00Z",
+                        "yoga": {
+                            "type": "StarWeekdayYoga",
+                            "yogaStarWeekday": {
+                                "name": "Gada",
+                                "yoga": "Gada",
+                                "nature": "Malefic",
+                                "desc": ""
+                            }
+                        }
+                    }
+                ],
+                "yogas": [
+                    {
+                        "name": 3,
+                        "transit": "2026-09-18T08:04:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 4,
+                        "transit": "2026-09-19T08:59:00Z",
+                        "yoga": null
+                    }
+                ],
+                "karanas": [
+                    {
+                        "name": 15,
+                        "transit": "2026-09-18T07:31:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 16,
+                        "transit": "2026-09-18T20:43:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 17,
+                        "transit": "2026-09-19T09:57:00Z",
+                        "yoga": null
+                    }
+                ],
+                "tithis": [
+                    {
+                        "name": 8,
+                        "transit": "2026-09-18T07:31:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 9,
+                        "transit": "2026-09-19T09:57:00Z",
+                        "yoga": null
+                    }
+                ],
+                "paadas": [
+                    {
+                        "name": 73,
+                        "transit": "2026-09-18T17:12:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 74,
+                        "transit": "2026-09-18T23:56:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 75,
+                        "transit": "2026-09-19T06:41:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 76,
+                        "transit": "2026-09-19T13:25:00Z",
+                        "yoga": null
+                    }
+                ],
+                "rasis": [
+                    {
+                        "name": 9,
+                        "transit": "2026-09-18T17:14:00Z",
+                        "yoga": null
+                    }
+                ],
+                "lagnas": [],
+                "rahuKalam": null,
+                "guliKalam": null,
+                "yamaGandam": null,
+                "marriage": [],
+                "good": [],
+                "bad": [],
+                "planets": {
+                    "lng": [
+                        237.20398,
+                        152.11919,
+                        246.55115,
+                        90.489456,
+                        169.62442,
+                        113.16897,
+                        190.80862,
+                        348.24298,
+                        304.10364,
+                        124.103645,
+                        338.95392,
+                        41.433647,
+                        279.00113
+                    ],
+                    "lat": [
+                        0,
+                        -0.0001074,
+                        -4.475918,
+                        0.8194843,
+                        -0.2822569,
+                        0.5681507,
+                        -5.7577815,
+                        -2.697924,
+                        0,
+                        0,
+                        -1.418695,
+                        -0.1537945,
+                        -4.2981706
+                    ],
+                    "dec": [
+                        0,
+                        1.4509615,
+                        -27.90933,
+                        21.984835,
+                        -5.7252007,
+                        16.158558,
+                        -18.616966,
+                        2.442638,
+                        -12.051497,
+                        0,
+                        -0.0361341,
+                        21.09512,
+                        -23.60995
+                    ],
+                    "speed": [
+                        0,
+                        0.9763821,
+                        11.86027,
+                        0.6046033,
+                        1.5372629,
+                        0.1937323,
+                        0.4609072,
+                        -0.0737708,
+                        -0.052992,
+                        0,
+                        -0.0275238,
+                        -0.0072067,
+                        -0.0119386
+                    ]
+                },
+                "tags": [
+                    "ShuklaPaksha"
+                ]
+            },
+            {
+                "year": 2026,
+                "month": 9,
+                "day": 20,
+                "zone": "Asia/Kolkata",
+                "geo": null,
+                "weekday": 0,
+                "sunRiseSet": null,
+                "moonRiseSet": null,
+                "stars": [
+                    {
+                        "name": 19,
+                        "transit": "2026-09-18T17:14:00Z",
+                        "yoga": {
+                            "type": "StarWeekdayYoga",
+                            "yogaStarWeekday": {
+                                "name": "Siddhi",
+                                "yoga": "Siddhi",
+                                "nature": "Benefic",
+                                "desc": ""
+                            }
+                        }
+                    },
+                    {
+                        "name": 20,
+                        "transit": "2026-09-19T20:13:00Z",
+                        "yoga": {
+                            "type": "StarWeekdayYoga",
+                            "yogaStarWeekday": {
+                                "name": "Subha",
+                                "yoga": "Subha",
+                                "nature": "Benefic",
+                                "desc": ""
+                            }
+                        }
+                    }
+                ],
+                "yogas": [
+                    {
+                        "name": 4,
+                        "transit": "2026-09-19T08:59:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 5,
+                        "transit": "2026-09-20T09:52:00Z",
+                        "yoga": null
+                    }
+                ],
+                "karanas": [
+                    {
+                        "name": 17,
+                        "transit": "2026-09-19T09:57:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 18,
+                        "transit": "2026-09-19T23:10:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 19,
+                        "transit": "2026-09-20T12:22:00Z",
+                        "yoga": null
+                    }
+                ],
+                "tithis": [
+                    {
+                        "name": 9,
+                        "transit": "2026-09-19T09:57:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 10,
+                        "transit": "2026-09-20T12:22:00Z",
+                        "yoga": null
+                    }
+                ],
+                "paadas": [
+                    {
+                        "name": 76,
+                        "transit": "2026-09-19T13:25:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 77,
+                        "transit": "2026-09-19T20:10:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 78,
+                        "transit": "2026-09-20T02:54:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 79,
+                        "transit": "2026-09-20T09:37:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 80,
+                        "transit": "2026-09-20T16:20:00Z",
+                        "yoga": null
+                    }
+                ],
+                "rasis": [
+                    {
+                        "name": 9,
+                        "transit": "2026-09-18T17:14:00Z",
+                        "yoga": null
+                    }
+                ],
+                "lagnas": [],
+                "rahuKalam": null,
+                "guliKalam": null,
+                "yamaGandam": null,
+                "marriage": [],
+                "good": [],
+                "bad": [],
+                "planets": {
+                    "lng": [
+                        238.09776,
+                        153.0958,
+                        258.42346,
+                        91.09316,
+                        171.15306,
+                        113.36214,
+                        191.25638,
+                        348.1689,
+                        304.05066,
+                        124.05065,
+                        338.92636,
+                        41.426025,
+                        278.98938
+                    ],
+                    "lat": [
+                        0,
+                        -8.62e-05,
+                        -3.8231301,
+                        0.8357613,
+                        -0.407919,
+                        0.5705003,
+                        -5.8827896,
+                        -2.6996398,
+                        0,
+                        0,
+                        -1.4188972,
+                        -0.1537652,
+                        -4.2978473
+                    ],
+                    "dec": [
+                        0,
+                        1.0630479,
+                        -26.639408,
+                        21.891361,
+                        -6.4326797,
+                        16.101826,
+                        -18.887175,
+                        2.4123077,
+                        -12.069822,
+                        0,
+                        -0.0472447,
+                        21.093817,
+                        -23.61241
+                    ],
+                    "speed": [
+                        0,
+                        0.9768436,
+                        11.897925,
+                        0.6028176,
+                        1.5200453,
+                        0.192603,
+                        0.4344481,
+                        -0.0743742,
+                        -0.052992,
+                        0,
+                        -0.0275898,
+                        -0.0080398,
+                        -0.0115411
+                    ]
+                },
+                "tags": [
+                    "ShuklaPaksha"
+                ]
+            },
+            {
+                "year": 2026,
+                "month": 9,
+                "day": 21,
+                "zone": "Asia/Kolkata",
+                "geo": null,
+                "weekday": 1,
+                "sunRiseSet": null,
+                "moonRiseSet": null,
+                "stars": [
+                    {
+                        "name": 20,
+                        "transit": "2026-09-19T20:13:00Z",
+                        "yoga": {
+                            "type": "StarWeekdayYoga",
+                            "yogaStarWeekday": {
+                                "name": "Utpaata",
+                                "yoga": "Utpaata",
+                                "nature": "Malefic",
+                                "desc": ""
+                            }
+                        }
+                    },
+                    {
+                        "name": 21,
+                        "transit": "2026-09-20T23:04:00Z",
+                        "yoga": {
+                            "type": "StarWeekdayYoga",
+                            "yogaStarWeekday": {
+                                "name": "Mrityu",
+                                "yoga": "Mrityu",
+                                "nature": "Malefic",
+                                "desc": ""
+                            }
+                        }
+                    }
+                ],
+                "yogas": [
+                    {
+                        "name": 5,
+                        "transit": "2026-09-20T09:52:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 6,
+                        "transit": "2026-09-21T10:35:00Z",
+                        "yoga": null
+                    }
+                ],
+                "karanas": [
+                    {
+                        "name": 19,
+                        "transit": "2026-09-20T12:22:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 20,
+                        "transit": "2026-09-21T01:29:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 21,
+                        "transit": "2026-09-21T14:31:00Z",
+                        "yoga": null
+                    }
+                ],
+                "tithis": [
+                    {
+                        "name": 10,
+                        "transit": "2026-09-20T12:22:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 11,
+                        "transit": "2026-09-21T14:31:00Z",
+                        "yoga": null
+                    }
+                ],
+                "paadas": [
+                    {
+                        "name": 80,
+                        "transit": "2026-09-20T16:20:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 81,
+                        "transit": "2026-09-20T23:01:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 82,
+                        "transit": "2026-09-21T05:41:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 83,
+                        "transit": "2026-09-21T12:20:00Z",
+                        "yoga": null
+                    }
+                ],
+                "rasis": [
+                    {
+                        "name": 9,
+                        "transit": "2026-09-18T17:14:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 10,
+                        "transit": "2026-09-21T05:45:00Z",
+                        "yoga": null
+                    }
+                ],
+                "lagnas": [],
+                "rahuKalam": null,
+                "guliKalam": null,
+                "yamaGandam": null,
+                "marriage": [],
+                "good": [],
+                "bad": [],
+                "planets": {
+                    "lng": [
+                        238.99234,
+                        154.07288,
+                        270.37366,
+                        91.69508,
+                        172.66452,
+                        113.55417,
+                        191.67719,
+                        348.09427,
+                        303.99765,
+                        123.997665,
+                        338.89874,
+                        41.41757,
+                        278.97803
+                    ],
+                    "lat": [
+                        0,
+                        -5.93e-05,
+                        -3.00075,
+                        0.8521159,
+                        -0.534187,
+                        0.5728733,
+                        -6.006158,
+                        -2.7012618,
+                        0,
+                        0,
+                        -1.4190844,
+                        -0.1537347,
+                        -4.2975035
+                    ],
+                    "dec": [
+                        0,
+                        0.6746948,
+                        -24.151175,
+                        21.795898,
+                        -7.1307235,
+                        16.0453,
+                        -19.14612,
+                        2.3818297,
+                        -12.088138,
+                        0,
+                        -0.0583659,
+                        21.092367,
+                        -23.614756
+                    ],
+                    "speed": [
+                        0,
+                        0.9773112,
+                        12.015416,
+                        0.6010205,
+                        1.5028583,
+                        0.1914509,
+                        0.4069787,
+                        -0.0749385,
+                        -0.052992,
+                        0,
+                        -0.0276451,
+                        -0.008869,
+                        -0.0111394
+                    ]
+                },
+                "tags": [
+                    "ShuklaPaksha"
+                ]
+            },
+            {
+                "year": 2026,
+                "month": 9,
+                "day": 22,
+                "zone": "Asia/Kolkata",
+                "geo": null,
+                "weekday": 2,
+                "sunRiseSet": null,
+                "moonRiseSet": null,
+                "stars": [
+                    {
+                        "name": 21,
+                        "transit": "2026-09-20T23:04:00Z",
+                        "yoga": {
+                            "type": "StarWeekdayYoga",
+                            "yogaStarWeekday": {
+                                "name": "Manas",
+                                "yoga": "Manas",
+                                "nature": "Benefic",
+                                "desc": ""
+                            }
+                        }
+                    },
+                    {
+                        "name": 22,
+                        "transit": "2026-09-22T01:37:00Z",
+                        "yoga": {
+                            "type": "StarWeekdayYoga",
+                            "yogaStarWeekday": {
+                                "name": "Lumba",
+                                "yoga": "Lumba",
+                                "nature": "Malefic",
+                                "desc": ""
+                            }
+                        }
+                    }
+                ],
+                "yogas": [
+                    {
+                        "name": 6,
+                        "transit": "2026-09-21T10:35:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 7,
+                        "transit": "2026-09-22T10:59:00Z",
+                        "yoga": null
+                    }
+                ],
+                "karanas": [
+                    {
+                        "name": 21,
+                        "transit": "2026-09-21T14:31:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 22,
+                        "transit": "2026-09-22T03:26:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 23,
+                        "transit": "2026-09-22T16:13:00Z",
+                        "yoga": null
+                    }
+                ],
+                "tithis": [
+                    {
+                        "name": 11,
+                        "transit": "2026-09-21T14:31:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 12,
+                        "transit": "2026-09-22T16:13:00Z",
+                        "yoga": null
+                    }
+                ],
+                "paadas": [
+                    {
+                        "name": 83,
+                        "transit": "2026-09-21T12:20:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 84,
+                        "transit": "2026-09-21T18:58:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 85,
+                        "transit": "2026-09-22T01:33:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 86,
+                        "transit": "2026-09-22T08:07:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 87,
+                        "transit": "2026-09-22T14:39:00Z",
+                        "yoga": null
+                    }
+                ],
+                "rasis": [
+                    {
+                        "name": 10,
+                        "transit": "2026-09-21T05:45:00Z",
+                        "yoga": null
+                    }
+                ],
+                "lagnas": [],
+                "rahuKalam": null,
+                "guliKalam": null,
+                "yamaGandam": null,
+                "marriage": [],
+                "good": [],
+                "bad": [],
+                "planets": {
+                    "lng": [
+                        239.88782,
+                        155.05043,
+                        282.47897,
+                        92.295204,
+                        174.15877,
+                        113.74503,
+                        192.06999,
+                        348.01904,
+                        303.94467,
+                        123.94467,
+                        338.8711,
+                        41.408287,
+                        278.9671
+                    ],
+                    "lat": [
+                        0,
+                        -2.79e-05,
+                        -2.0350423,
+                        0.8685487,
+                        -0.6608307,
+                        0.5752696,
+                        -6.127638,
+                        -2.7027895,
+                        0,
+                        0,
+                        -1.4192569,
+                        -0.153703,
+                        -4.2971387
+                    ],
+                    "dec": [
+                        0,
+                        0.2859933,
+                        -20.562231,
+                        21.698484,
+                        -7.818921,
+                        15.98899,
+                        -19.393328,
+                        2.3512194,
+                        -12.106443,
+                        0,
+                        -0.0694938,
+                        21.090773,
+                        -23.616983
+                    ],
+                    "speed": [
+                        0,
+                        0.9777868,
+                        12.206667,
+                        0.5992121,
+                        1.4856524,
+                        0.1902762,
+                        0.3784856,
+                        -0.0754634,
+                        -0.052992,
+                        0,
+                        -0.0276899,
+                        -0.0096941,
+                        -0.0107335
+                    ]
+                },
+                "tags": [
+                    "ShuklaPaksha"
+                ]
+            },
+            {
+                "year": 2026,
+                "month": 9,
+                "day": 23,
+                "zone": "Asia/Kolkata",
+                "geo": null,
+                "weekday": 3,
+                "sunRiseSet": null,
+                "moonRiseSet": null,
+                "stars": [
+                    {
+                        "name": 22,
+                        "transit": "2026-09-22T01:37:00Z",
+                        "yoga": {
+                            "type": "StarWeekdayYoga",
+                            "yogaStarWeekday": {
+                                "name": "Chhatra",
+                                "yoga": "Chhatra",
+                                "nature": "Benefic",
+                                "desc": ""
+                            }
+                        }
+                    },
+                    {
+                        "name": 23,
+                        "transit": "2026-09-23T03:39:00Z",
+                        "yoga": {
+                            "type": "StarWeekdayYoga",
+                            "yogaStarWeekday": {
+                                "name": "Mitra",
+                                "yoga": "Mitra",
+                                "nature": "Benefic",
+                                "desc": ""
+                            }
+                        }
+                    }
+                ],
+                "yogas": [
+                    {
+                        "name": 7,
+                        "transit": "2026-09-22T10:59:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 8,
+                        "transit": "2026-09-23T10:57:00Z",
+                        "yoga": null
+                    }
+                ],
+                "karanas": [
+                    {
+                        "name": 23,
+                        "transit": "2026-09-22T16:13:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 24,
+                        "transit": "2026-09-23T04:52:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 25,
+                        "transit": "2026-09-23T17:21:00Z",
+                        "yoga": null
+                    }
+                ],
+                "tithis": [
+                    {
+                        "name": 12,
+                        "transit": "2026-09-22T16:13:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 13,
+                        "transit": "2026-09-23T17:21:00Z",
+                        "yoga": null
+                    }
+                ],
+                "paadas": [
+                    {
+                        "name": 87,
+                        "transit": "2026-09-22T14:39:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 88,
+                        "transit": "2026-09-22T21:08:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 89,
+                        "transit": "2026-09-23T03:35:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 90,
+                        "transit": "2026-09-23T10:01:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 91,
+                        "transit": "2026-09-23T16:23:00Z",
+                        "yoga": null
+                    }
+                ],
+                "rasis": [
+                    {
+                        "name": 10,
+                        "transit": "2026-09-21T05:45:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 11,
+                        "transit": "2026-09-23T16:27:00Z",
+                        "yoga": null
+                    }
+                ],
+                "lagnas": [],
+                "rahuKalam": null,
+                "guliKalam": null,
+                "yamaGandam": null,
+                "marriage": [],
+                "good": [],
+                "bad": [],
+                "planets": {
+                    "lng": [
+                        240.78427,
+                        156.02846,
+                        294.80804,
+                        92.89351,
+                        175.63579,
+                        113.934715,
+                        192.4338,
+                        347.94336,
+                        303.8917,
+                        123.89168,
+                        338.84338,
+                        41.398182,
+                        278.95657
+                    ],
+                    "lat": [
+                        0,
+                        6.8e-06,
+                        -0.9589362,
+                        0.8850601,
+                        -0.7876227,
+                        0.5776891,
+                        -6.2469616,
+                        -2.7042222,
+                        0,
+                        0,
+                        -1.4194145,
+                        -0.1536702,
+                        -4.296754
+                    ],
+                    "dec": [
+                        0,
+                        -0.1029666,
+                        -16.024332,
+                        21.59916,
+                        -8.496863,
+                        15.932909,
+                        -19.628296,
+                        2.3204927,
+                        -12.124741,
+                        0,
+                        -0.0806241,
+                        21.089035,
+                        -23.619095
+                    ],
+                    "speed": [
+                        0,
+                        0.9782729,
+                        12.460703,
+                        0.5973924,
+                        1.4683737,
+                        0.1890789,
+                        0.3489611,
+                        -0.075949,
+                        -0.052992,
+                        0,
+                        -0.0277243,
+                        -0.0105149,
+                        -0.0103238
+                    ]
+                },
+                "tags": [
+                    "ShuklaPaksha"
+                ]
+            },
+            {
+                "year": 2026,
+                "month": 9,
+                "day": 24,
+                "zone": "Asia/Kolkata",
+                "geo": null,
+                "weekday": 4,
+                "sunRiseSet": null,
+                "moonRiseSet": null,
+                "stars": [
+                    {
+                        "name": 23,
+                        "transit": "2026-09-23T03:39:00Z",
+                        "yoga": {
+                            "type": "StarWeekdayYoga",
+                            "yogaStarWeekday": {
+                                "name": "Srivatsa",
+                                "yoga": "Srivatsa",
+                                "nature": "Benefic",
+                                "desc": ""
+                            }
+                        }
+                    },
+                    {
+                        "name": 24,
+                        "transit": "2026-09-24T05:05:00Z",
+                        "yoga": {
+                            "type": "StarWeekdayYoga",
+                            "yogaStarWeekday": {
+                                "name": "Vajra",
+                                "yoga": "Vajra",
+                                "nature": "Malefic",
+                                "desc": ""
+                            }
+                        }
+                    }
+                ],
+                "yogas": [
+                    {
+                        "name": 8,
+                        "transit": "2026-09-23T10:57:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 9,
+                        "transit": "2026-09-24T10:24:00Z",
+                        "yoga": null
+                    }
+                ],
+                "karanas": [
+                    {
+                        "name": 25,
+                        "transit": "2026-09-23T17:21:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 26,
+                        "transit": "2026-09-24T05:39:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 27,
+                        "transit": "2026-09-24T17:48:00Z",
+                        "yoga": null
+                    }
+                ],
+                "tithis": [
+                    {
+                        "name": 13,
+                        "transit": "2026-09-23T17:21:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 14,
+                        "transit": "2026-09-24T17:48:00Z",
+                        "yoga": null
+                    }
+                ],
+                "paadas": [
+                    {
+                        "name": 91,
+                        "transit": "2026-09-23T16:23:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 92,
+                        "transit": "2026-09-23T22:44:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 93,
+                        "transit": "2026-09-24T05:01:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 94,
+                        "transit": "2026-09-24T11:17:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 95,
+                        "transit": "2026-09-24T17:30:00Z",
+                        "yoga": null
+                    }
+                ],
+                "rasis": [
+                    {
+                        "name": 11,
+                        "transit": "2026-09-23T16:27:00Z",
+                        "yoga": null
+                    }
+                ],
+                "lagnas": [],
+                "rahuKalam": null,
+                "guliKalam": null,
+                "yamaGandam": null,
+                "marriage": [],
+                "good": [],
+                "bad": [],
+                "planets": {
+                    "lng": [
+                        241.6818,
+                        157.00697,
+                        307.41608,
+                        93.48998,
+                        177.09547,
+                        114.123184,
+                        192.76758,
+                        347.86716,
+                        303.83868,
+                        123.838684,
+                        338.81564,
+                        41.38726,
+                        278.94644
+                    ],
+                    "lat": [
+                        0,
+                        4.29e-05,
+                        0.1857891,
+                        0.9016504,
+                        -0.9143377,
+                        0.5801317,
+                        -6.363839,
+                        -2.70556,
+                        0,
+                        0,
+                        -1.4195575,
+                        -0.1536361,
+                        -4.29635
+                    ],
+                    "dec": [
+                        0,
+                        -0.4920956,
+                        -10.713925,
+                        21.497967,
+                        -9.164141,
+                        15.877065,
+                        -19.8505,
+                        2.289665,
+                        -12.143028,
+                        0,
+                        -0.0917527,
+                        21.087152,
+                        -23.621092
+                    ],
+                    "speed": [
+                        0,
+                        0.9787719,
+                        12.761365,
+                        0.5955612,
+                        1.4509622,
+                        0.1878591,
+                        0.3184043,
+                        -0.0763955,
+                        -0.052992,
+                        0,
+                        -0.0277483,
+                        -0.0113312,
+                        -0.0099102
+                    ]
+                },
+                "tags": [
+                    "ShuklaPaksha"
+                ]
+            },
+            {
+                "year": 2026,
+                "month": 9,
+                "day": 25,
+                "zone": "Asia/Kolkata",
+                "geo": null,
+                "weekday": 5,
+                "sunRiseSet": null,
+                "moonRiseSet": null,
+                "stars": [
+                    {
+                        "name": 24,
+                        "transit": "2026-09-24T05:05:00Z",
+                        "yoga": {
+                            "type": "StarWeekdayYoga",
+                            "yogaStarWeekday": {
+                                "name": "Saumya",
+                                "yoga": "Saumya",
+                                "nature": "Benefic",
+                                "desc": ""
+                            }
+                        }
+                    },
+                    {
+                        "name": 25,
+                        "transit": "2026-09-25T05:52:00Z",
+                        "yoga": {
+                            "type": "StarWeekdayYoga",
+                            "yogaStarWeekday": {
+                                "name": "Dhwansha",
+                                "yoga": "Dhwansha",
+                                "nature": "Malefic",
+                                "desc": ""
+                            }
+                        }
+                    }
+                ],
+                "yogas": [
+                    {
+                        "name": 9,
+                        "transit": "2026-09-24T10:24:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 10,
+                        "transit": "2026-09-25T09:21:00Z",
+                        "yoga": null
+                    }
+                ],
+                "karanas": [
+                    {
+                        "name": 27,
+                        "transit": "2026-09-24T17:48:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 28,
+                        "transit": "2026-09-25T05:47:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 29,
+                        "transit": "2026-09-25T17:37:00Z",
+                        "yoga": null
+                    }
+                ],
+                "tithis": [
+                    {
+                        "name": 14,
+                        "transit": "2026-09-24T17:48:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 15,
+                        "transit": "2026-09-25T17:37:00Z",
+                        "yoga": null
+                    }
+                ],
+                "paadas": [
+                    {
+                        "name": 95,
+                        "transit": "2026-09-24T17:30:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 96,
+                        "transit": "2026-09-24T23:40:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 97,
+                        "transit": "2026-09-25T05:49:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 98,
+                        "transit": "2026-09-25T11:54:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 99,
+                        "transit": "2026-09-25T17:58:00Z",
+                        "yoga": null
+                    }
+                ],
+                "rasis": [
+                    {
+                        "name": 11,
+                        "transit": "2026-09-23T16:27:00Z",
+                        "yoga": null
+                    }
+                ],
+                "lagnas": [],
+                "rahuKalam": null,
+                "guliKalam": null,
+                "yamaGandam": null,
+                "marriage": [],
+                "good": [],
+                "bad": [],
+                "planets": {
+                    "lng": [
+                        242.58047,
+                        157.98601,
+                        320.33942,
+                        94.084625,
+                        178.53764,
+                        114.310425,
+                        193.07028,
+                        347.79056,
+                        303.7857,
+                        123.7857,
+                        338.78787,
+                        41.375523,
+                        278.93674
+                    ],
+                    "lat": [
+                        0,
+                        7.88e-05,
+                        1.3471173,
+                        0.9183199,
+                        -1.0407504,
+                        0.5825973,
+                        -6.4779587,
+                        -2.7068017,
+                        0,
+                        0,
+                        -1.4196857,
+                        -0.153601,
+                        -4.2959275
+                    ],
+                    "dec": [
+                        0,
+                        -0.8813052,
+                        -4.8311195,
+                        21.394945,
+                        -9.820338,
+                        15.821469,
+                        -20.059393,
+                        2.2587514,
+                        -12.161306,
+                        0,
+                        -0.1028755,
+                        21.085127,
+                        -23.622969
+                    ],
+                    "speed": [
+                        0,
+                        0.9792864,
+                        13.087472,
+                        0.5937177,
+                        1.4333532,
+                        0.1866169,
+                        0.2868225,
+                        -0.0768028,
+                        -0.052992,
+                        0,
+                        -0.027762,
+                        -0.012143,
+                        -0.009493
+                    ]
+                },
+                "tags": [
+                    "ShuklaPaksha"
+                ]
+            },
+            {
+                "year": 2026,
+                "month": 9,
+                "day": 26,
+                "zone": "Asia/Kolkata",
+                "geo": null,
+                "weekday": 6,
+                "sunRiseSet": null,
+                "moonRiseSet": null,
+                "stars": [
+                    {
+                        "name": 25,
+                        "transit": "2026-09-25T05:52:00Z",
+                        "yoga": {
+                            "type": "StarWeekdayYoga",
+                            "yogaStarWeekday": {
+                                "name": "Kaaldanda",
+                                "yoga": "Kaaldanda",
+                                "nature": "Malefic",
+                                "desc": ""
+                            }
+                        }
+                    },
+                    {
+                        "name": 26,
+                        "transit": "2026-09-26T06:02:00Z",
+                        "yoga": {
+                            "type": "StarWeekdayYoga",
+                            "yogaStarWeekday": {
+                                "name": "Dhumra",
+                                "yoga": "Dhumra",
+                                "nature": "Malefic",
+                                "desc": ""
+                            }
+                        }
+                    }
+                ],
+                "yogas": [
+                    {
+                        "name": 10,
+                        "transit": "2026-09-25T09:21:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 11,
+                        "transit": "2026-09-26T07:47:00Z",
+                        "yoga": null
+                    }
+                ],
+                "karanas": [
+                    {
+                        "name": 29,
+                        "transit": "2026-09-25T17:37:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 30,
+                        "transit": "2026-09-26T05:17:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 31,
+                        "transit": "2026-09-26T16:49:00Z",
+                        "yoga": null
+                    }
+                ],
+                "tithis": [
+                    {
+                        "name": 15,
+                        "transit": "2026-09-25T17:37:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 16,
+                        "transit": "2026-09-26T16:49:00Z",
+                        "yoga": null
+                    }
+                ],
+                "paadas": [
+                    {
+                        "name": 99,
+                        "transit": "2026-09-25T17:58:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 100,
+                        "transit": "2026-09-25T23:59:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 101,
+                        "transit": "2026-09-26T05:58:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 102,
+                        "transit": "2026-09-26T11:55:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 103,
+                        "transit": "2026-09-26T17:50:00Z",
+                        "yoga": null
+                    }
+                ],
+                "rasis": [
+                    {
+                        "name": 11,
+                        "transit": "2026-09-23T16:27:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 12,
+                        "transit": "2026-09-26T00:03:00Z",
+                        "yoga": null
+                    }
+                ],
+                "lagnas": [],
+                "rahuKalam": null,
+                "guliKalam": null,
+                "yamaGandam": null,
+                "marriage": [],
+                "good": [],
+                "bad": [],
+                "planets": {
+                    "lng": [
+                        243.48042,
+                        158.96556,
+                        333.59128,
+                        94.677414,
+                        179.96208,
+                        114.49641,
+                        193.34088,
+                        347.71356,
+                        303.7327,
+                        123.732704,
+                        338.76013,
+                        41.362976,
+                        278.92746
+                    ],
+                    "lat": [
+                        0,
+                        0.0001125,
+                        2.463211,
+                        0.935069,
+                        -1.1666346,
+                        0.5850857,
+                        -6.5889835,
+                        -2.7079475,
+                        0,
+                        0,
+                        -1.4197992,
+                        -0.1535649,
+                        -4.2954865
+                    ],
+                    "dec": [
+                        0,
+                        -1.2705079,
+                        1.3941592,
+                        21.290134,
+                        -10.465033,
+                        15.766132,
+                        -20.254404,
+                        2.227768,
+                        -12.179575,
+                        0,
+                        -0.1139887,
+                        21.08296,
+                        -23.62473
+                    ],
+                    "speed": [
+                        0,
+                        0.9798189,
+                        13.413927,
+                        0.5918608,
+                        1.4154748,
+                        0.185352,
+                        0.2542317,
+                        -0.0771712,
+                        -0.052992,
+                        0,
+                        -0.0277656,
+                        -0.0129503,
+                        -0.0090723
+                    ]
+                },
+                "tags": [
+                    "KrishnaPaksha"
+                ]
+            },
+            {
+                "year": 2026,
+                "month": 9,
+                "day": 27,
+                "zone": "Asia/Kolkata",
+                "geo": null,
+                "weekday": 0,
+                "sunRiseSet": null,
+                "moonRiseSet": null,
+                "stars": [
+                    {
+                        "name": 26,
+                        "transit": "2026-09-26T06:02:00Z",
+                        "yoga": {
+                            "type": "StarWeekdayYoga",
+                            "yogaStarWeekday": {
+                                "name": "Susthira",
+                                "yoga": "Susthira",
+                                "nature": "Benefic",
+                                "desc": ""
+                            }
+                        }
+                    },
+                    {
+                        "name": 27,
+                        "transit": "2026-09-27T05:38:00Z",
+                        "yoga": {
+                            "type": "StarWeekdayYoga",
+                            "yogaStarWeekday": {
+                                "name": "Pravardhamama",
+                                "yoga": "Pravardhamama",
+                                "nature": "Benefic",
+                                "desc": ""
+                            }
+                        }
+                    }
+                ],
+                "yogas": [
+                    {
+                        "name": 11,
+                        "transit": "2026-09-26T07:47:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 12,
+                        "transit": "2026-09-27T05:47:00Z",
+                        "yoga": null
+                    }
+                ],
+                "karanas": [
+                    {
+                        "name": 31,
+                        "transit": "2026-09-26T16:49:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 32,
+                        "transit": "2026-09-27T04:12:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 33,
+                        "transit": "2026-09-27T15:29:00Z",
+                        "yoga": null
+                    }
+                ],
+                "tithis": [
+                    {
+                        "name": 16,
+                        "transit": "2026-09-26T16:49:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 17,
+                        "transit": "2026-09-27T15:29:00Z",
+                        "yoga": null
+                    }
+                ],
+                "paadas": [
+                    {
+                        "name": 103,
+                        "transit": "2026-09-26T17:50:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 104,
+                        "transit": "2026-09-26T23:43:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 105,
+                        "transit": "2026-09-27T05:34:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 106,
+                        "transit": "2026-09-27T11:24:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 107,
+                        "transit": "2026-09-27T17:11:00Z",
+                        "yoga": null
+                    }
+                ],
+                "rasis": [
+                    {
+                        "name": 12,
+                        "transit": "2026-09-26T00:03:00Z",
+                        "yoga": null
+                    }
+                ],
+                "lagnas": [],
+                "rahuKalam": null,
+                "guliKalam": null,
+                "yamaGandam": null,
+                "marriage": [],
+                "good": [],
+                "bad": [],
+                "planets": {
+                    "lng": [
+                        244.3817,
+                        159.94565,
+                        347.15863,
+                        95.26834,
+                        181.36848,
+                        114.68112,
+                        193.57841,
+                        347.63623,
+                        303.67972,
+                        123.67971,
+                        338.73236,
+                        41.34962,
+                        278.9186
+                    ],
+                    "lat": [
+                        0,
+                        0.0001421,
+                        3.4655066,
+                        0.9518979,
+                        -1.291761,
+                        0.5875967,
+                        -6.6965537,
+                        -2.7089968,
+                        0,
+                        0,
+                        -1.4198982,
+                        -0.1535278,
+                        -4.295028
+                    ],
+                    "dec": [
+                        0,
+                        -1.6596167,
+                        7.692519,
+                        21.183578,
+                        -11.097792,
+                        15.711065,
+                        -20.434938,
+                        2.1967297,
+                        -12.197835,
+                        0,
+                        -0.1250881,
+                        21.08065,
+                        -23.626373
+                    ],
+                    "speed": [
+                        0,
+                        0.9803713,
+                        13.7141695,
+                        0.5899884,
+                        1.397248,
+                        0.184064,
+                        0.2206578,
+                        -0.0775007,
+                        -0.052992,
+                        0,
+                        -0.0277591,
+                        -0.0137528,
+                        -0.0086481
+                    ]
+                },
+                "tags": [
+                    "KrishnaPaksha"
+                ]
+            },
+            {
+                "year": 2026,
+                "month": 9,
+                "day": 28,
+                "zone": "Asia/Kolkata",
+                "geo": null,
+                "weekday": 1,
+                "sunRiseSet": null,
+                "moonRiseSet": null,
+                "stars": [
+                    {
+                        "name": 27,
+                        "transit": "2026-09-27T05:38:00Z",
+                        "yoga": {
+                            "type": "StarWeekdayYoga",
+                            "yogaStarWeekday": {
+                                "name": "Matanga",
+                                "yoga": "Matanga",
+                                "nature": "Benefic",
+                                "desc": ""
+                            }
+                        }
+                    },
+                    {
+                        "name": 1,
+                        "transit": "2026-09-28T04:46:00Z",
+                        "yoga": {
+                            "type": "StarWeekdayYoga",
+                            "yogaStarWeekday": {
+                                "name": "Raksha",
+                                "yoga": "Raksha",
+                                "nature": "Malefic",
+                                "desc": ""
+                            }
+                        }
+                    }
+                ],
+                "yogas": [
+                    {
+                        "name": 12,
+                        "transit": "2026-09-27T05:47:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 13,
+                        "transit": "2026-09-28T03:23:00Z",
+                        "yoga": null
+                    }
+                ],
+                "karanas": [
+                    {
+                        "name": 33,
+                        "transit": "2026-09-27T15:29:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 34,
+                        "transit": "2026-09-28T02:39:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 35,
+                        "transit": "2026-09-28T13:44:00Z",
+                        "yoga": null
+                    }
+                ],
+                "tithis": [
+                    {
+                        "name": 17,
+                        "transit": "2026-09-27T15:29:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 18,
+                        "transit": "2026-09-28T13:44:00Z",
+                        "yoga": null
+                    }
+                ],
+                "paadas": [
+                    {
+                        "name": 107,
+                        "transit": "2026-09-27T17:11:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 108,
+                        "transit": "2026-09-27T22:58:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 1,
+                        "transit": "2026-09-28T04:46:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 2,
+                        "transit": "2026-09-28T10:29:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 3,
+                        "transit": "2026-09-28T16:12:00Z",
+                        "yoga": null
+                    }
+                ],
+                "rasis": [
+                    {
+                        "name": 12,
+                        "transit": "2026-09-26T00:03:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 1,
+                        "transit": "2026-09-28T04:46:00Z",
+                        "yoga": null
+                    }
+                ],
+                "lagnas": [],
+                "rahuKalam": null,
+                "guliKalam": null,
+                "yamaGandam": null,
+                "marriage": [],
+                "good": [],
+                "bad": [],
+                "planets": {
+                    "lng": [
+                        245.28442,
+                        160.9263,
+                        1.0028182,
+                        95.85738,
+                        182.75644,
+                        114.86453,
+                        193.78189,
+                        347.5586,
+                        303.6267,
+                        123.62672,
+                        338.7046,
+                        41.335472,
+                        278.9102
+                    ],
+                    "lat": [
+                        0,
+                        0.0001657,
+                        4.2847195,
+                        0.9688071,
+                        -1.4158964,
+                        0.5901302,
+                        -6.8002825,
+                        -2.7099495,
+                        0,
+                        0,
+                        -1.4199826,
+                        -0.1534898,
+                        -4.294553
+                    ],
+                    "dec": [
+                        0,
+                        -2.0485446,
+                        13.746536,
+                        21.075317,
+                        -11.718168,
+                        15.656278,
+                        -20.600386,
+                        2.1656518,
+                        -12.216085,
+                        0,
+                        -0.13617,
+                        21.0782,
+                        -23.627897
+                    ],
+                    "speed": [
+                        0,
+                        0.9809447,
+                        13.963939,
+                        0.5880979,
+                        1.3785849,
+                        0.1827524,
+                        0.1861356,
+                        -0.0777912,
+                        -0.052992,
+                        0,
+                        -0.0277425,
+                        -0.0145508,
+                        -0.0082204
+                    ]
+                },
+                "tags": [
+                    "KrishnaPaksha"
+                ]
+            },
+            {
+                "year": 2026,
+                "month": 9,
+                "day": 29,
+                "zone": "Asia/Kolkata",
+                "geo": null,
+                "weekday": 2,
+                "sunRiseSet": null,
+                "moonRiseSet": null,
+                "stars": [
+                    {
+                        "name": 1,
+                        "transit": "2026-09-28T04:46:00Z",
+                        "yoga": {
+                            "type": "StarWeekdayYoga",
+                            "yogaStarWeekday": {
+                                "name": "Amrita",
+                                "yoga": "Amrita",
+                                "nature": "Benefic",
+                                "desc": ""
+                            }
+                        }
+                    },
+                    {
+                        "name": 2,
+                        "transit": "2026-09-29T03:33:00Z",
+                        "yoga": {
+                            "type": "StarWeekdayYoga",
+                            "yogaStarWeekday": {
+                                "name": "Mushala",
+                                "yoga": "Mushala",
+                                "nature": "Malefic",
+                                "desc": ""
+                            }
+                        }
+                    }
+                ],
+                "yogas": [
+                    {
+                        "name": 13,
+                        "transit": "2026-09-28T03:23:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 14,
+                        "transit": "2026-09-29T00:43:00Z",
+                        "yoga": null
+                    }
+                ],
+                "karanas": [
+                    {
+                        "name": 35,
+                        "transit": "2026-09-28T13:44:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 36,
+                        "transit": "2026-09-29T00:44:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 37,
+                        "transit": "2026-09-29T11:40:00Z",
+                        "yoga": null
+                    }
+                ],
+                "tithis": [
+                    {
+                        "name": 18,
+                        "transit": "2026-09-28T13:44:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 19,
+                        "transit": "2026-09-29T11:40:00Z",
+                        "yoga": null
+                    }
+                ],
+                "paadas": [
+                    {
+                        "name": 3,
+                        "transit": "2026-09-28T16:12:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 4,
+                        "transit": "2026-09-28T21:53:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 5,
+                        "transit": "2026-09-29T03:33:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 6,
+                        "transit": "2026-09-29T09:12:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 7,
+                        "transit": "2026-09-29T14:51:00Z",
+                        "yoga": null
+                    }
+                ],
+                "rasis": [
+                    {
+                        "name": 1,
+                        "transit": "2026-09-28T04:46:00Z",
+                        "yoga": null
+                    }
+                ],
+                "lagnas": [],
+                "rahuKalam": null,
+                "guliKalam": null,
+                "yamaGandam": null,
+                "marriage": [],
+                "good": [],
+                "bad": [],
+                "planets": {
+                    "lng": [
+                        246.18866,
+                        161.90755,
+                        15.063767,
+                        96.44453,
+                        184.12547,
+                        115.046616,
+                        193.95038,
+                        347.48068,
+                        303.57373,
+                        123.57373,
+                        338.67688,
+                        41.320522,
+                        278.90216
+                    ],
+                    "lat": [
+                        0,
+                        0.000182,
+                        4.858927,
+                        0.9857974,
+                        -1.5388008,
+                        0.5926861,
+                        -6.8997583,
+                        -2.7108054,
+                        0,
+                        0,
+                        -1.4200525,
+                        -0.153451,
+                        -4.294061
+                    ],
+                    "dec": [
+                        0,
+                        -2.4372041,
+                        19.189238,
+                        20.965395,
+                        -12.325696,
+                        15.601783,
+                        -20.750109,
+                        2.13455,
+                        -12.234326,
+                        0,
+                        -0.1472302,
+                        21.075607,
+                        -23.629305
+                    ],
+                    "speed": [
+                        0,
+                        0.9815387,
+                        14.14555,
+                        0.5861859,
+                        1.3593878,
+                        0.1814161,
+                        0.1507094,
+                        -0.0780426,
+                        -0.052992,
+                        0,
+                        -0.0277159,
+                        -0.0153441,
+                        -0.0077893
+                    ]
+                },
+                "tags": [
+                    "KrishnaPaksha"
+                ]
+            },
+            {
+                "year": 2026,
+                "month": 9,
+                "day": 30,
+                "zone": "Asia/Kolkata",
+                "geo": null,
+                "weekday": 3,
+                "sunRiseSet": null,
+                "moonRiseSet": null,
+                "stars": [
+                    {
+                        "name": 2,
+                        "transit": "2026-09-29T03:33:00Z",
+                        "yoga": {
+                            "type": "StarWeekdayYoga",
+                            "yogaStarWeekday": {
+                                "name": "Kaana",
+                                "yoga": "Kaana",
+                                "nature": "Malefic",
+                                "desc": ""
+                            }
+                        }
+                    },
+                    {
+                        "name": 3,
+                        "transit": "2026-09-30T02:06:00Z",
+                        "yoga": {
+                            "type": "StarWeekdayYoga",
+                            "yogaStarWeekday": {
+                                "name": "Siddhi",
+                                "yoga": "Siddhi",
+                                "nature": "Benefic",
+                                "desc": ""
+                            }
+                        }
+                    }
+                ],
+                "yogas": [
+                    {
+                        "name": 14,
+                        "transit": "2026-09-29T00:43:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 15,
+                        "transit": "2026-09-29T21:50:00Z",
+                        "yoga": null
+                    }
+                ],
+                "karanas": [
+                    {
+                        "name": 37,
+                        "transit": "2026-09-29T11:40:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 38,
+                        "transit": "2026-09-29T22:34:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 39,
+                        "transit": "2026-09-30T09:25:00Z",
+                        "yoga": null
+                    }
+                ],
+                "tithis": [
+                    {
+                        "name": 19,
+                        "transit": "2026-09-29T11:40:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 20,
+                        "transit": "2026-09-30T09:25:00Z",
+                        "yoga": null
+                    }
+                ],
+                "paadas": [
+                    {
+                        "name": 7,
+                        "transit": "2026-09-29T14:51:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 8,
+                        "transit": "2026-09-29T20:29:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 9,
+                        "transit": "2026-09-30T02:06:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 10,
+                        "transit": "2026-09-30T07:43:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 11,
+                        "transit": "2026-09-30T13:20:00Z",
+                        "yoga": null
+                    }
+                ],
+                "rasis": [
+                    {
+                        "name": 1,
+                        "transit": "2026-09-28T04:46:00Z",
+                        "yoga": null
+                    },
+                    {
+                        "name": 2,
+                        "transit": "2026-09-30T07:43:00Z",
+                        "yoga": null
+                    }
+                ],
+                "lagnas": [],
+                "rahuKalam": null,
+                "guliKalam": null,
+                "yamaGandam": null,
+                "marriage": [],
+                "good": [],
+                "bad": [],
+                "planets": {
+                    "lng": [
+                        247.09451,
+                        162.88939,
+                        29.268538,
+                        97.02975,
+                        185.47499,
+                        115.227356,
+                        194.08302,
+                        347.40253,
+                        303.52072,
+                        123.52074,
+                        338.64917,
+                        41.304783,
+                        278.8946
+                    ],
+                    "lat": [
+                        0,
+                        0.0001896,
+                        5.1418424,
+                        1.0028697,
+                        -1.660226,
+                        0.5952645,
+                        -6.9945416,
+                        -2.7115636,
+                        0,
+                        0,
+                        -1.420108,
+                        -0.1534113,
+                        -4.293554
+                    ],
+                    "dec": [
+                        0,
+                        -2.8255067,
+                        23.618805,
+                        20.853855,
+                        -12.9198885,
+                        15.54759,
+                        -20.883453,
+                        2.1034398,
+                        -12.252558,
+                        0,
+                        -0.1582648,
+                        21.072876,
+                        -23.630594
+                    ],
+                    "speed": [
+                        0,
+                        0.9821518,
+                        14.251234,
+                        0.5842485,
+                        1.3395474,
+                        0.1800542,
+                        0.1144322,
+                        -0.0782544,
+                        -0.052992,
+                        0,
+                        -0.0276791,
+                        -0.0161327,
+                        -0.0073546
+                    ]
+                },
+                "tags": [
+                    "Krithika",
+                    "KrishnaPaksha"
+                ]
+            }
+        ]
+    }
+}
