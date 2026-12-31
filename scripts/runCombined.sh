@@ -15,4 +15,5 @@ export ASTRO_BIN='./astroBin/astroBin'
 ## when debugging, we can run ephimeris seperately
 export ASTRO_EPHIMERIS_ENDPOINT="localhost:9090"
 
-go run ./cmd/combined/main.go
+reflex $(cat .reflex) -- go run cmd/combined/main.go
+# go run ./cmd/combined/main.go

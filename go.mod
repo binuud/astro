@@ -4,9 +4,11 @@ go 1.27.2
 
 require (
 	buf.build/go/protoyaml v0.7.0
+	github.com/binuud/watchdog v0.1.46
 	github.com/google/uuid v1.6.0
 	github.com/grpc-ecosystem/grpc-gateway/v2 v2.33.0
 	github.com/modelcontextprotocol/go-sdk v1.8.0
+	github.com/rs/cors v1.11.1
 	github.com/sirupsen/logrus v1.10.2
 	go.mongodb.org/mongo-driver v1.17.10
 	golang.org/x/exp v0.0.0-20261014143641-f0251eb4aa3e

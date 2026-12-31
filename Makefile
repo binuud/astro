@@ -52,6 +52,11 @@ build-combined: ## Build astro combined image astro + ephimeris
 build-mcp-server: ## Build astro mcp server
 	go build -o $(GOBIN)/mcp-astro-server ./cmd/mcpServer/.
 
+build-ui: ## build ui image, and copy distribution file to ./ui folder
+	cd ../astro-ui && make build-embed
+	rm -rf cmd/combined/ui/*
+	cp -R ../astro-ui/angular/dist/astro-ui/browser/ cmd/combined/ui/
+
 deploy: ## Deploy all images to docker hub
 	@echo "====================> Pushing image to dockerhub$(AWS_ECR) ."
 	## @docker login --username=$(DOCKER_HUB_USER) --password="$(DOCKER_HUB_PASSWD)"
@@ -154,6 +159,7 @@ run-astro: ## Start astro
 	./scripts/runAstro.sh
 
 run: ## Start astro, cities, panchang, ephimeris server
+	@echo "Access ui using http://binuud.loc:9080/"
 	./scripts/runCombined.sh	
 
 run-mcp-server: ## run the mcp server
