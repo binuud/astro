@@ -41,7 +41,7 @@ type AstroClient interface {
 	// update place and birth details
 	Update(ctx context.Context, in *UserUpdateRequest, opts ...grpc.CallOption) (*UserUpdateResponse, error)
 	// check chart for a given date and time
-	Check(ctx context.Context, in *UserGetRequest, opts ...grpc.CallOption) (*UserGetResponse, error)
+	Check(ctx context.Context, in *UserCreateRequest, opts ...grpc.CallOption) (*UserCreateResponse, error)
 	// get chart and dasa
 	Get(ctx context.Context, in *UserGetRequest, opts ...grpc.CallOption) (*UserGetResponse, error)
 	// list all charts of user/global charts
@@ -76,9 +76,9 @@ func (c *astroClient) Update(ctx context.Context, in *UserUpdateRequest, opts ..
 	return out, nil
 }
 
-func (c *astroClient) Check(ctx context.Context, in *UserGetRequest, opts ...grpc.CallOption) (*UserGetResponse, error) {
+func (c *astroClient) Check(ctx context.Context, in *UserCreateRequest, opts ...grpc.CallOption) (*UserCreateResponse, error) {
 	cOpts := append([]grpc.CallOption{grpc.StaticMethod()}, opts...)
-	out := new(UserGetResponse)
+	out := new(UserCreateResponse)
 	err := c.cc.Invoke(ctx, Astro_Check_FullMethodName, in, out, cOpts...)
 	if err != nil {
 		return nil, err
@@ -115,7 +115,7 @@ type AstroServer interface {
 	// update place and birth details
 	Update(context.Context, *UserUpdateRequest) (*UserUpdateResponse, error)
 	// check chart for a given date and time
-	Check(context.Context, *UserGetRequest) (*UserGetResponse, error)
+	Check(context.Context, *UserCreateRequest) (*UserCreateResponse, error)
 	// get chart and dasa
 	Get(context.Context, *UserGetRequest) (*UserGetResponse, error)
 	// list all charts of user/global charts
@@ -136,7 +136,7 @@ func (UnimplementedAstroServer) Create(context.Context, *UserCreateRequest) (*Us
 func (UnimplementedAstroServer) Update(context.Context, *UserUpdateRequest) (*UserUpdateResponse, error) {
 	return nil, status.Error(codes.Unimplemented, "method Update not implemented")
 }
-func (UnimplementedAstroServer) Check(context.Context, *UserGetRequest) (*UserGetResponse, error) {
+func (UnimplementedAstroServer) Check(context.Context, *UserCreateRequest) (*UserCreateResponse, error) {
 	return nil, status.Error(codes.Unimplemented, "method Check not implemented")
 }
 func (UnimplementedAstroServer) Get(context.Context, *UserGetRequest) (*UserGetResponse, error) {
@@ -203,7 +203,7 @@ func _Astro_Update_Handler(srv interface{}, ctx context.Context, dec func(interf
 }
 
 func _Astro_Check_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(UserGetRequest)
+	in := new(UserCreateRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
@@ -215,7 +215,7 @@ func _Astro_Check_Handler(srv interface{}, ctx context.Context, dec func(interfa
 		FullMethod: Astro_Check_FullMethodName,
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(AstroServer).Check(ctx, req.(*UserGetRequest))
+		return srv.(AstroServer).Check(ctx, req.(*UserCreateRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }

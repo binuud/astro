@@ -107,7 +107,7 @@ service Astro {
     };
   }
   // check chart for a given date and time
-  rpc Check(UserGetRequest) returns (UserGetResponse) {
+  rpc Check(UserCreateRequest) returns (UserCreateResponse) {
     option (google.api.http) = {
       post : "/v1/astro/check"
       body: "*"
