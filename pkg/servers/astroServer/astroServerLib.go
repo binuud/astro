@@ -72,6 +72,54 @@ func CreateRecord(in *astroV1.UserCreateRequest) (*astroV1.AstroObject, error) {
 	return astroObject, nil
 }
 
+func CheckRecord(in *astroV1.UserCreateRequest) (*astroV1.AstroObject, error) {
+
+	metaData := &astroV1.Metadata{
+		Uid:  uuid.New().String(),
+		Name: in.Metadata.Name,
+		// Owner, err = authServer.GetUserUuidFromContext(ctx)
+		CreatedAt: timestamppb.New(time.Now()),
+		UpdatedAt: timestamppb.New(time.Now()),
+		ChartType: astroV1.Metadata_Global,
+	}
+
+	// logrus.Info("Received Create: ", in)
+
+	chart, err := astro.NewAstroChart(&astroV1.BirthData{
+		Tob: &astroV1.TobData{
+			D:    in.BirthData.Tob.D,
+			M:    in.BirthData.Tob.M,
+			Y:    in.BirthData.Tob.Y,
+			Hour: in.BirthData.Tob.Hour,
+			Min:  in.BirthData.Tob.Min,
+			Sec:  in.BirthData.Tob.Sec,
+			Zone: in.BirthData.Tob.Zone,
+		},
+		Pob: &astroV1.PobData{
+			City:    in.BirthData.Pob.City,
+			State:   in.BirthData.Pob.State,
+			Country: in.BirthData.Pob.Country,
+			Lat:     in.BirthData.Pob.Lat,
+			Long:    in.BirthData.Pob.Long,
+		},
+	})
+	if err != nil {
+		logrus.Errorf("Cannot prepare chart err(%v)", err)
+	}
+	// chart.PrintChartTable()
+
+	astroObject := &astroV1.AstroObject{
+		Metadata:  metaData,
+		BirthData: chart.BirthData,
+		Planets: &astroV1.Planets{
+			PlanetsMap: chart.Planets.PlanetsMap,
+		},
+		Dashas: chart.Dashas,
+	}
+
+	return astroObject, nil
+}
+
 func UpdateRecord(in *astroV1.UserUpdateRequest) (*astroV1.AstroObject, error) {
 
 	chart, err := astro.NewAstroChart(in.BirthData)

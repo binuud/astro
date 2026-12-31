@@ -12,7 +12,7 @@ paths:
         content:
           application/json:
             schema:
-              $ref: '#/components/schemas/UserGetRequest'
+              $ref: '#/components/schemas/UserCreateRequest'
         required: true
       responses:
         "200":
@@ -20,7 +20,7 @@ paths:
           content:
             application/json:
               schema:
-                $ref: '#/components/schemas/UserGetResponse'
+                $ref: '#/components/schemas/UserCreateResponse'
   /v1/astro/create:
     post:
       operationId: create
@@ -692,13 +692,6 @@ components:
       properties:
         astro:
           $ref: '#/components/schemas/AstroObject'
-    UserGetRequest:
-      type: object
-      properties:
-        uuid:
-          type: string
-        name:
-          type: string
     UserGetResponse:
       type: object
       properties:

@@ -1117,11 +1117,11 @@ const file_v1_astro_astro_proto_rawDesc = "" +
 	"\x05astro\x18\x01 \x03(\v2\x12.astro.AstroObjectR\x05astro\x121\n" +
 	"\n" +
 	"pagination\x18\x02 \x01(\v2\x11.astro.PaginationR\n" +
-	"pagination2\xb1\x03\n" +
+	"pagination2\xb7\x03\n" +
 	"\x05Astro\x12Z\n" +
 	"\x06Create\x12\x18.astro.UserCreateRequest\x1a\x19.astro.UserCreateResponse\"\x1b\x82\xd3\xe4\x93\x02\x15:\x01*\"\x10/v1/astro/create\x12Z\n" +
-	"\x06Update\x12\x18.astro.UserUpdateRequest\x1a\x19.astro.UserUpdateResponse\"\x1b\x82\xd3\xe4\x93\x02\x15:\x01*\"\x10/v1/astro/update\x12R\n" +
-	"\x05Check\x12\x15.astro.UserGetRequest\x1a\x16.astro.UserGetResponse\"\x1a\x82\xd3\xe4\x93\x02\x14:\x01*\"\x0f/v1/astro/check\x12K\n" +
+	"\x06Update\x12\x18.astro.UserUpdateRequest\x1a\x19.astro.UserUpdateResponse\"\x1b\x82\xd3\xe4\x93\x02\x15:\x01*\"\x10/v1/astro/update\x12X\n" +
+	"\x05Check\x12\x18.astro.UserCreateRequest\x1a\x19.astro.UserCreateResponse\"\x1a\x82\xd3\xe4\x93\x02\x14:\x01*\"\x0f/v1/astro/check\x12K\n" +
 	"\x03Get\x12\x15.astro.UserGetRequest\x1a\x16.astro.UserGetResponse\"\x15\x82\xd3\xe4\x93\x02\x0f\x12\r/v1/astro/get\x12O\n" +
 	"\x04List\x12\x16.astro.UserListRequest\x1a\x17.astro.UserListResponse\"\x16\x82\xd3\xe4\x93\x02\x10\x12\x0e/v1/astro/listB/Z-github.com/dronasys-com/astro/gen/go/v1/astrob\x06proto3"
 
@@ -1184,12 +1184,12 @@ var file_v1_astro_astro_proto_depIdxs = []int32{
 	3,  // 19: astro.Planets.PlanetsMapEntry.value:type_name -> astro.PlanetDetails
 	6,  // 20: astro.Astro.Create:input_type -> astro.UserCreateRequest
 	8,  // 21: astro.Astro.Update:input_type -> astro.UserUpdateRequest
-	10, // 22: astro.Astro.Check:input_type -> astro.UserGetRequest
+	6,  // 22: astro.Astro.Check:input_type -> astro.UserCreateRequest
 	10, // 23: astro.Astro.Get:input_type -> astro.UserGetRequest
 	12, // 24: astro.Astro.List:input_type -> astro.UserListRequest
 	7,  // 25: astro.Astro.Create:output_type -> astro.UserCreateResponse
 	9,  // 26: astro.Astro.Update:output_type -> astro.UserUpdateResponse
-	11, // 27: astro.Astro.Check:output_type -> astro.UserGetResponse
+	7,  // 27: astro.Astro.Check:output_type -> astro.UserCreateResponse
 	11, // 28: astro.Astro.Get:output_type -> astro.UserGetResponse
 	13, // 29: astro.Astro.List:output_type -> astro.UserListResponse
 	25, // [25:30] is the sub-list for method output_type

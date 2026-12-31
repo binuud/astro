@@ -91,7 +91,7 @@ func local_request_Astro_Update_0(ctx context.Context, marshaler runtime.Marshal
 
 func request_Astro_Check_0(ctx context.Context, marshaler runtime.Marshaler, client AstroClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
 	var (
-		protoReq UserGetRequest
+		protoReq UserCreateRequest
 		metadata runtime.ServerMetadata
 	)
 	if err := marshaler.NewDecoder(req.Body).Decode(&protoReq); err != nil && !errors.Is(err, io.EOF) {
@@ -106,7 +106,7 @@ func request_Astro_Check_0(ctx context.Context, marshaler runtime.Marshaler, cli
 
 func local_request_Astro_Check_0(ctx context.Context, marshaler runtime.Marshaler, server AstroServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
 	var (
-		protoReq UserGetRequest
+		protoReq UserCreateRequest
 		metadata runtime.ServerMetadata
 	)
 	if err := marshaler.NewDecoder(req.Body).Decode(&protoReq); err != nil && !errors.Is(err, io.EOF) {

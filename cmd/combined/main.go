@@ -85,6 +85,11 @@ func runHtppServer() {
 		log.Fatalln(err)
 	}
 
+	err = astroV1.RegisterCitiesHandler(ctx, gwMux, conn)
+	if err != nil {
+		log.Fatalln(err)
+	}
+
 	httpMux := serveUI()
 	httpMux.Handle("/api/", http.StripPrefix("/api", gwMux))
 

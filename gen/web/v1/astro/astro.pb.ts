@@ -121,8 +121,8 @@ export class Astro {
   static Update(req: UserUpdateRequest, initReq?: fm.InitReq): Promise<UserUpdateResponse> {
     return fm.fetchReq<UserUpdateRequest, UserUpdateResponse>(`/v1/astro/update`, {...initReq, method: "POST", body: JSON.stringify(req, fm.replacer)})
   }
-  static Check(req: UserGetRequest, initReq?: fm.InitReq): Promise<UserGetResponse> {
-    return fm.fetchReq<UserGetRequest, UserGetResponse>(`/v1/astro/check`, {...initReq, method: "POST", body: JSON.stringify(req, fm.replacer)})
+  static Check(req: UserCreateRequest, initReq?: fm.InitReq): Promise<UserCreateResponse> {
+    return fm.fetchReq<UserCreateRequest, UserCreateResponse>(`/v1/astro/check`, {...initReq, method: "POST", body: JSON.stringify(req, fm.replacer)})
   }
   static Get(req: UserGetRequest, initReq?: fm.InitReq): Promise<UserGetResponse> {
     return fm.fetchReq<UserGetRequest, UserGetResponse>(`/v1/astro/get?${fm.renderURLSearchParams(req, [])}`, {...initReq, method: "GET"})

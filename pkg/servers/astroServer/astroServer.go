@@ -35,6 +35,22 @@ func (s *AstroGRPCServer) Create(ctx context.Context, in *astroV1.UserCreateRequ
 
 }
 
+func (s *AstroGRPCServer) Check(ctx context.Context, in *astroV1.UserCreateRequest) (*astroV1.UserCreateResponse, error) {
+
+	logrus.Info("Received Check: ", in)
+
+	astroObject, err := CheckRecord(in)
+	if err != nil {
+		logrus.Error("Cannot CheckRecord")
+		return nil, err
+	}
+
+	return &astroV1.UserCreateResponse{
+		Astro: astroObject,
+	}, nil
+
+}
+
 func (s *AstroGRPCServer) Update(ctx context.Context, in *astroV1.UserUpdateRequest) (*astroV1.UserUpdateResponse, error) {
 
 	logrus.Info("Received Update: ", in)
